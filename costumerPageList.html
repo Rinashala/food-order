@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Customer List</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./assets/css/costumerPageList.css" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+
+<body>
+    <aside>
+        <article class="asideTopIcons">
+            <article class="asideLogoAndName">
+                <figure class="asideTopLogo">
+                    <img src="./assets/img/logo.png" alt="Logo" />
+                </figure>
+                <article class="asideTopName">
+                    <h1>Davur</h1>
+                </article>
+            </article>
+
+            <article class="asideTopIcon">
+                <span class="material-symbols-outlined cursorPointer menuIcon">
+                    menu
+                </span>
+                <article class="closeIcon">
+                    <span class="material-symbols-outlined"> close </span>
+                </article>
+            </article>
+        </article>
+
+        <a href="index.html">
+            <article class="asideLinks dFlex flexDirectionColumn gap10px">
+                <article class="asideLink padding20px">
+                    <img src="./assets/img/ic_dashboard.png" alt="Dashboard" />
+                    <h1>Dashboard</h1>
+                </article>
+        </a>
+
+        <a href="orders.html">
+            <article class="asideLink padding20px asideLinkOrders">
+                <figure>
+                    <img src="./assets/img/ic_order.png" alt="Order " />
+                </figure>
+                <h1 class="fweight500">
+                    <p>Orders <span class="ordersNumber">25</span></p>
+                </h1>
+            </article>
+        </a>
+
+
+
+        <a href="review-page.html">
+            <article class="asideLink asideMenus padding20px dFlex justifyContentSpaceBetween">
+                <article class="asideMenusTextAndIcon">
+
+                    <img src="./assets/img/menus.png" alt="Menu" />
+
+
+                    <h1>Reviews</h1>
+
+                </article>
+                <img src="assets/img/ic_right_arrow.png" alt="Right Arrow" />
+            </article>
+        </a>
+
+        <a href="costumerPageList.html">
+            <article class="asideLink dFlex flexDirectionColumn padding20px">
+                <article class="dFlex justifyContentSpaceBetween">
+                    <article class="asideCustomersTextAndIcon">
+                        <img src="./assets/img/ic_customer.png" alt="Customer" />
+                        <h1 class="active">Customers</h1>
+                    </article>
+                    <img src="./assets/img/ic_bottom_arrow.png" class="Bottom Arrow" />
+                </article>
+                <article class="activeLink"></article>
+                <article class="asideCustomersMoreLinks dFlex flexDirectionColumn">
+                    <a class="mainTextColor" href="#">Add New</a>
+                    <a class="mainTextColor" href="#">Members</a>
+                    <a class="mainTextColor" href="#">General Customers</a>
+                </article>
+            </article>
+        </a>
+
+        <a href="analytics.html">
+            <article class="asideLink padding20px dFlex justifyContentSpaceBetween">
+                <article class="asideAnalyticsTextAndIcon">
+                    <img src="./assets/img/ic_analytics.png" class="Analytics Logo" />
+                    <h1>Analytics</h1>
+                </article>
+                <img src="./assets/img/ic_right_arrow.png" class="Right Arrow Logo" />
+            </article>
+            </article>
+        </a>
+
+        <article class="asideMenu padding20px dFlex flexDirectionColumn gap20px">
+            <article class="asideAddMenusInfo">
+                <h4>Organize your menus through button below</h4>
+                <button class="cursorPointer">Add Menus</button>
+                <article class="asideAddMenusIcon">
+                    <img src="./assets/img/addMenusIcon.png" class="Add Menu Icon" />
+                </article>
+            </article>
+            <article class="asideAllRights dFlex flexDirectionColumn gap10px">
+                <h4 class="primaryColor">Davur Restaurant Admin Dashboard</h4>
+                <h6 class="primaryColor">@ 2020 All Rights Reserved</h6>
+
+                <p class="primaryColor">Made with love by Peterdraw</p>
+            </article>
+        </article>
+    </aside>
+
+    <div class="mainDiv">
+        <!-- Navbar -->
+        <nav class="navbar">
+            <form>
+                <input type="text" placeholder="Search here" name="search" />
+                <span class="material-symbols-outlined"> search </span>
+            </form>
+
+            <article class="navLinks dFlex gap10px">
+                <a href="#">About</a>
+                <a class="activeNavLink" href="#">Tools</a>
+                <a href="#">Help</a>
+            </article>
+
+            <section class="dFlex alignItemsCenter gap30px">
+                <article class="notificationIcon">
+                    <figure>
+                        <img src="./assets/img/ic_notification.png" alt="Notification" />
+                        <figcaption class="numberOfNotifications">
+                            <p>12</p>
+                        </figcaption>
+                    </figure>
+                </article>
+                <figure class="messageIcon">
+                    <img src="./assets/img/ic_chat.png" alt="Chat" />
+                    <figcaption class="numberOfMessages">
+                        <p>2</p>
+                    </figcaption>
+                </figure>
+                <figure class="giftIcon">
+                    <img src="./assets/img/ic_gift.png" alt="Gift" />
+                    <figcaption class="numberOfGiftIcon">
+                        <p>2</p>
+                    </figcaption>
+                </figure>
+                <figure class="settingsIcon">
+                    <img src="./assets/img/ic_setting.png" alt="Settings" />
+                    <figcaption class="statusOfSettings">
+                        <p>!</p>
+                    </figcaption>
+                </figure>
+                <article class="profileIcon">
+                    <p class="colorWhite">Hello, Samuel</p>
+                    <figure class="profileIconImage">
+                        <img src="./assets/img/profileImage.png" alt="Profile" />
+                    </figure>
+                </article>
+                <figure class="profileIconOnly">
+                    <img src="./assets/img/profileImage.png" alt="Profile" />
+                </figure>
+            </section>
+        </nav>
+
+        <header class="header-container">
+            <div class="header-title">
+                <h1 class="fweight500"> General Customers</h1>
+                <p class="paragraph">Here is your general customers list data</p>
+            </div>
+            <div>
+                <div class="filter-button">
+                    <img src="./assets/img/CustomerPageList/filter.png" alt="Filter Icon" />
+                    <p>Filter</p>
+                    <img class="imgtwo" src="./assets/img/CustomerPageList/Vector.png" alt="Vector Icon" />
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <table>
+                <thead>
+                    <tr>
+                        <th>
+                            <div class="title">
+                                <p>Customer ID</p>
+                                <img src="./assets/img/CustomerPageList/ic_sort1.png" alt="Sort" />
+                            </div>
+                        </th>
+                        <th>
+                            <div class="title">
+                                <p>Join Date</p>
+                                <img src="./assets/img/CustomerPageList/ic_sort2.png" alt="Sort" />
+                            </div>
+                        </th>
+                        <th>
+                            <div class="title">
+                                <p>Customer Name</p>
+                                <img src="./assets/img/CustomerPageList/ic_sort2.png" alt="Sort" />
+                            </div>
+                        </th>
+                        <th>
+                            <div class="title">
+                                <p>Location</p>
+                                <img src="./assets/img/CustomerPageList/ic_sort2.png" alt="Sort" />
+                            </div>
+                        </th>
+                        <th>
+                            <div class="title">
+                                <p>Total Spent</p>
+                                <img src="./assets/img/CustomerPageList/ic_sort2.png" alt="Sort" />
+                            </div>
+                        </th>
+                        <th>
+                            <div class="title">
+                                <p>Last Order</p>
+                                <img src="./assets/img/CustomerPageList/ic_sort2.png" alt="Sort" />
+                            </div>
+                        </th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody class="tableBody">
+                    <!-- <tr>
+              <td>#C-004560</td>
+              <td>26 March 2020, 12:42 AM</td>
+              <td>Veronica</td>
+              <td>21 King Street London</td>
+              <td>$74.92</td>
+              <td class="lastOrder">$21.55</td>
+              <td class="more-options">
+                <img
+                  src="./assets/img/CustomerPageList/more_vertical.png"
+                  alt="More Options"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>#C-004562</td>
+              <td>26 March 2020, 12:42 AM</td>
+              <td>Olivia Shine</td>
+              <td>35 Station Road London</td>
+              <td>$82.46</td>
+              <td class="lastOrder">$42.85</td>
+              <td class="more-options">
+                <img
+                  src="./assets/img/CustomerPageList/more_vertical.png"
+                  alt="More Options"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>#C-00456</td>
+              <td>26 March 2020, 01:42 PM</td>
+              <td>David Horison</td>
+              <td>981 St. John’s Road London</td>
+              <td>$24.55</td>
+              <td class="lastOrder">$14.89</td>
+              <td class="more-options">
+                <img
+                  src="./assets/img/CustomerPageList/more_vertical.png"
+                  alt="More Options"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>#C-004563</td>
+              <td>26 March 2020, 12:42 AM</td>
+              <td>Roberto Carlo</td>
+              <td>544 Manor Road London</td>
+              <td>$34.41</td>
+              <td class="lastOrder">$8.13</td>
+              <td class="more-options">
+                <img
+                  src="./assets/img/CustomerPageList/more_vertical.png"
+                  alt="More Options"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>#C-004561</td>
+              <td>26 March 2020, 12:42 AM</td>
+              <td>Samantha Bake</td>
+              <td>79 The Drive London</td>
+              <td>$22.18</td>
+              <td class="lastOrder">$11.41</td>
+              <td class="more-options">
+                <img
+                  src="./assets/img/CustomerPageList/more_vertical.png"
+                  alt="More Options"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>#C-00451</td>
+              <td>26 March 2020, 12:42 AM</td>
+              <td>James Witcwicky</td>
+              <td>Corner Street 5th London</td>
+              <td>$164.52</td>
+              <td class="lastOrder">$67.27</td>
+              <td class="more-options">
+                <img
+                  src="./assets/img/CustomerPageList/more_vertical.png"
+                  alt="More Options"
+                />
+              </td>
+            </tr>
+             <tr class="blueColone">
+              <td>#C-00458</td>
+              <td>26 March 2020, 12:42 AM</td>
+              <td>Rendy Greenlee</td>
+              <td>32 The Green London</td>
+              <td>$44.99</td>
+              <td class="lastOrder">$24.17</td>
+              <td class="more-options">
+                <img
+                  src="./assets/img/CustomerPageList/more_vertical.png"
+                  alt="More Options"
+                />
+              </td>
+              <td class="actions">
+                <div class="pop-up dFlex flexDirectionColumn gap20px">
+                  <a href="order-detail-page.html"
+                    ><p class="viewDetail">View Detail</p></a
+                  >
+                  <p>Edit</p>
+                  <p>Delete</p>
+                </div>
+              </td>
+            </tr>
+            <tr>
+              <td>#C-004564</td>
+              <td>26 March 2020, 12:42 AM</td>
+              <td>Franky Sihotang</td>
+              <td>6 The Avenue London</td>
+              <td>$45.86</td>
+              <td class="lastOrder">$17.31</td>
+              <td class="more-options">
+                <img
+                  src="./assets/img/CustomerPageList/more_vertical.png"
+                  alt="More Options"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>#C-00459</td>
+              <td>26 March 2020, 12:42 AM</td>
+              <td>Jessica Wong</td>
+              <td>11 Church Road London</td>
+              <td>$24.17</td>
+              <td class="lastOrder">$11.41</td>
+              <td class="more-options">
+                <img
+                  src="./assets/img/CustomerPageList/more_vertical.png"
+                  alt="More Options"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td>#C-00457</td>
+              <td>26 March 2020, 02:12 AM</td>
+              <td>Emilia Johanson</td>
+              <td>67 St. John's Road London</td>
+              <td>$251.16</td>
+              <td class="lastOrder">$91.68</td>
+              <td class="more-options">
+                <img
+                  src="./assets/img/CustomerPageList/more_vertical.png"
+                  alt="More Options"
+                />
+              </td>
+            </tr> -->
+                </tbody>
+            </table>
+        </main>
+        <section class="pagination">
+            <p>Showing 10 from 46 data</p>
+            <article class="buttons">
+                <article class="dFlex alignCenter alignItemsCenter justifyCenter gap10px prevBtn cursorPointer">
+                    <img src="./assets/img/ic_arrows.png" />
+                    <a class="">Previous</a>
+                </article>
+                <article class="pagesButtons">
+
+                </article>
+                <article class="dFlex gap10px alignCenter alignItemsCenter justifyCenter nextBtn cursorPointer">
+                    <a>Next</a>
+                    <img src="./assets/img/ic_other_arrows.png" />
+                </article>
+            </article>
+        </section>
+    </div>
+
+
+    <script type="module" src="./assets/js/customers/customers.js"></script>
+</body>
+
+</html>

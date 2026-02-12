@@ -1,0 +1,557 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "poppins";
+
+}
+
+
+body {
+  display: grid;
+  grid-template-columns: auto 1fr !important;
+  box-sizing: border-box;
+  width: 100% !important;
+}
+
+
+
+.mainDiv {
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* Globals */
+
+.dFlex {
+  display: flex;
+}
+
+.flexDirectionColumn {
+  flex-direction: column;
+}
+
+.cursorPointer {
+  cursor: pointer;
+}
+
+.alignItemsCenter {
+  align-items: center;
+}
+
+.justifyContentCenter {
+  justify-content: center;
+}
+
+.justifyContentSpaceBetween {
+  justify-content: space-between;
+}
+
+.alignStart {
+  align-items: start;
+}
+
+.gap10px {
+  gap: 10px;
+}
+
+.gap30px {
+  gap: 30px;
+}
+
+.gap20px {
+  gap: 20px;
+}
+
+.padding10px {
+  padding: 10px;
+}
+
+.mainTextColor {
+  color: #969ba0;
+}
+
+.padding20px {
+  padding: 20px;
+}
+
+.colorWhite {
+  color: white;
+}
+
+.textAlignCenter {
+  text-align: center;
+}
+
+.positionRelative {
+  position: relative;
+}
+
+.positionAbsolute {
+  position: absolute;
+}
+
+.bgWhite {
+  background-color: white;
+}
+
+.fontSize2rem {
+  font-size: 2rem;
+}
+
+.fontSize1rem {
+  font-size: 1rem;
+}
+
+.fweight400 {
+  font-weight: 400;
+}
+
+.fweight500 {
+  font-weight: 500;
+}
+
+.fweight600 {
+  font-weight: 600;
+}
+
+.primaryColor {
+  color: #969ba0;
+}
+
+.activeBlueColor {
+  color: #2F4CDD;
+}
+
+.bgActiveColor {
+  background-color: #fafbff;
+
+}
+
+
+/* Aside  */
+
+aside {
+  width: 230px;
+  background-color: #ffffff;
+  font-size: 1rem;
+}
+
+.active {
+  color: #2F4CDD;
+}
+
+aside a {
+  text-decoration: none;
+  color: #969BA0;
+}
+
+.closeIcon {
+  display: none;
+}
+
+
+
+.asideTopLogo {
+  background: linear-gradient(#2f4cdd, #d45bff);
+  display: flex;
+  justify-content: space-between;
+  border-radius: 16px;
+  padding: 5px;
+}
+
+.asideLogoAndName {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.asideTopIcon {
+  display: flex;
+  align-items: center;
+}
+
+.asideTopIcons {
+  display: flex;
+  justify-content: space-between;
+  height: 120px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.asideLink {
+  position: relative;
+}
+
+.asideLink img {
+  width: 20px;
+  height: 20px;
+}
+
+.activeAsideLink {
+  background-color: #fafbff;
+}
+
+.activeAsideLink a {
+  color: blue;
+}
+
+.asideLink :hover {
+  color: blue;
+}
+
+.activeLink {
+  background-color: #2f4cdd;
+  width: 8px;
+  height: 67px;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  box-sizing: content-box;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+
+.asideLinks article:not(.active) {
+  color: #969ba0;
+  display: flex;
+  gap: 10px;
+}
+
+.asideLinks article h1 {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.active {
+  display: flex;
+  gap: 10px;
+  color: blue;
+  background-color: #fafbff;
+  font-weight: 600;
+}
+
+.active h1 {
+  color: #2f4cdd;
+}
+
+.asideLinks article:not(.activeLink):hover {
+  background-color: #fafbff;
+  cursor: pointer;
+}
+
+.ordersNumber {
+  background-color: #2f4cdd;
+  color: white;
+  border-radius: 8px;
+  padding: 10px;
+  width: 32px;
+  font-size: 1rem;
+  position: absolute;
+  top: 10px;
+  right: 60px;
+}
+
+.asideAddMenusInfo {
+  background: linear-gradient(#2f4cdd, #d45bff);
+  padding: 20px;
+  border-radius: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-content: center;
+  position: relative;
+  gap: 10px;
+  margin-top: 70px;
+}
+
+.asideAddMenusInfo button {
+  padding: 10px;
+  color: black;
+  font-weight: 500;
+  background-color: white;
+  border: none;
+}
+
+.asideAddMenusIcon {
+  position: absolute;
+  top: -60px;
+  left: 50px;
+}
+
+.asideAddMenusInfo h4 {
+  color: white;
+  font-weight: 400;
+  font-size: 1rem;
+}
+
+.asideAllRights {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.asideMenu {
+  color: #3c4469;
+  height: 250px;
+}
+
+.asideAddMenusInfo {
+  padding-top: 60px;
+}
+
+.asideCustomersMoreLinks {
+  padding-left: 35px;
+}
+
+.asideCustomersMoreLinks a {
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: all 0.5s ease;
+}
+
+.asideCustomersMoreLinks a:hover {
+  color: #3c4469;
+}
+
+/* Navbar */
+
+nav {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  height: 120px;
+}
+
+.profileIconOnly {
+  display: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: #3e4954;
+  font-weight: 500;
+}
+
+form {
+  border: 1px solid #a4a4a4;
+  border-radius: 8px;
+  height: 26px;
+  background-color: #fdfdfd;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+form input {
+  border: none;
+  outline: none;
+  color: #a4a4a4;
+  max-width: 300px;
+  min-width: 50px;
+}
+
+.searchInput span {
+  color: #a4a4a4;
+  width: 30px;
+}
+
+.activeNavLink {
+  color: #2f4cdd;
+  text-decoration: underline;
+}
+
+.notificationIcon,
+.messageIcon {
+  position: relative;
+  background-color: #e9ecff;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.notificationIcon,
+.messageIcon span {
+  color: #2f4cdd;
+}
+
+.numberOfNotifications,
+.numberOfMessages {
+  position: absolute;
+  color: white;
+  background-color: #2f4cdd;
+  border-radius: 50%;
+  padding: 5px;
+  top: -10px;
+  left: 30px;
+}
+
+.profileIcon {
+  display: flex;
+  align-items: center;
+  background-color: #2f4cdd;
+  width: 160px;
+  height: 50px;
+  border-radius: 10px;
+  border-top-right-radius: 25px;
+  border-bottom-right-radius: 25px;
+  position: relative;
+  padding-left: 5px;
+}
+
+.profileIcon img {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  top: 0px;
+  right: 0px;
+}
+
+.giftIcon,
+.settingsIcon {
+  position: relative;
+  background-color: gray;
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.giftIcon {
+  background-color: #f1f1f1;
+}
+
+.settingsIcon {
+  background-color: #ffebe7;
+}
+
+.numberOfGiftIcon,
+.statusOfSettings {
+  position: absolute;
+  top: -5px;
+  left: 45px;
+  color: white;
+  border-radius: 50%;
+  padding: 5px;
+}
+
+.numberOfGiftIcon,
+.statusOfSettings,
+.numberOfNotifications,
+.numberOfMessages {
+  font-size: 1rem;
+  width: 25px;
+  height: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.numberOfGiftIcon {
+  background-color: #3e4954;
+}
+
+.statusOfSettings {
+  background-color: #ff6d4d;
+}
+
+.manageDashboardSection img {
+  width: 50px;
+  height: 50px;
+}
+
+
+@media (max-width: 1530px) {
+  form input {
+    width: 250px;
+  }
+}
+
+@media (max-width: 1300px) {
+  .navLinks {
+    display: none;
+  }
+}
+
+
+@media (max-width: 1050px) {
+  form input {
+    width: 100px;
+  }
+
+  .notificationIcon {
+    display: none;
+  }
+
+  .profileIconOnly {
+    display: flex;
+  }
+
+  .profileIcon {
+    display: none;
+  }
+
+ 
+}
+
+@media (max-width: 950px) {
+  .asideMenu {
+    display: none;
+  }
+
+  aside {
+    width: auto;
+  }
+
+  aside h1,.asideCustomersMoreLinks a,
+  .asideMenu {
+    display: none;
+  }
+
+  .asideLink h1 {
+    display: none;
+  }
+ 
+}
+
+
+@media (max-width: 800px) {
+  .asideAddMenusInfo {
+    width: 150px;
+  }
+
+  .asideAddMenusIcon {
+    left: 30%;
+  }
+
+
+  .profileIconOnly {
+    display: flex;
+  }
+}
+
+@media (max-width: 650px) {
+ 
+  .messageIcon,
+  .giftIcon {
+    display: none;
+  }
+}
+
+
+
+@media (max-width: 470px) {
+  .settingsIcon {
+    display: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .searchInput input {
+    width: 100px;
+  }
+}

@@ -1,0 +1,438 @@
+body {
+  font-family: "Poppins";
+  background-color: #f9f9f9;
+}
+
+.analyticsOrderChartContainter {
+
+}
+
+.analyticsOrderChart {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+
+a {
+  list-style: none;
+  text-decoration: none;
+}
+
+.padding10px {
+  padding: 10px;
+}
+
+.dGrid {
+  display: grid;
+}
+
+.gridTwoColumns {
+  grid-template-columns: 1fr 1fr;
+}
+
+.margin2rem {
+  margin: 2rem;
+}
+
+.justifyContentCenter {
+  justify-content: center;
+}
+
+.bRadius20px {
+  border-radius: 20px;
+}
+
+.header-analytics h2 {
+  font-size: 28px;
+}
+
+.header-analytics p {
+  font-size: 16px;
+  color: #969ba0;
+}
+
+.date-header {
+  background-color: #f4f5f9;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.filter {
+  width: 180px;
+  height: 55px;
+}
+
+.filter h3,
+.filter p {
+  padding-top: 1rem;
+  line-height: 0.5;
+}
+
+.filter h3 {
+  color: #3e4954;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.filter p {
+  color: #3e4954;
+  font-size: 12px;
+}
+
+#arrow-img {
+  color: #d3d6e4;
+}
+
+#date-img {
+  color: #2f4cdd;
+}
+
+.sales-stats {
+  width: 60%;
+}
+
+.sales-stats p {
+  font-size: 13px;
+  color: #969ba0;
+}
+
+.card-chart h3 {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.card-chart p {
+  font-size: 12px;
+  color: #969ba0;
+}
+
+.card-calendar {
+  gap: 10px;
+  background-color: #f9f9f9;
+  border: 5px solid #f9f9f9;
+  border-radius: 6px;
+  padding: 0 24px 0 0;
+  margin-top: 20px;
+}
+
+.activeButton {
+  background-color: white;
+  font-weight: 600;
+  padding: 5px;
+  
+}
+
+#buttons p {
+  cursor: pointer;
+}
+
+/* Card 2 */
+.menu-card {
+  grid-template-columns: 1fr 1fr 1fr;
+  align-content: center;
+  gap: 2rem;
+}
+
+.section-favorite {
+  margin-top: 20px;
+}
+
+.fav-orders {
+  justify-content: space-around;
+}
+
+.fav-chart {
+  width: 97%;
+  padding: 15px;
+}
+
+.fav-items {
+  margin-top: 20px;
+}
+
+.fav-items h3 {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.fav-items p {
+  font-size: 12px;
+  color: #969ba0;
+}
+
+.card-week {
+  background-color: #f9f9f9;
+  border: 5px solid #f9f9f9;
+  border-radius: 6px;
+  padding: 0 2px 0 0;
+  margin-top: 20px;
+}
+
+.card-week p {
+  cursor: pointer;
+}
+
+.activeFavoriteButton {
+  background-color: white;
+  padding: 10px;
+  font-weight: 500;
+}
+
+.menu-item p {
+  font-size: 13px;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.rating {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.rating img {
+  width: 70px;
+  height: 11px;
+}
+
+.rating p {
+  font-size: 12px;
+  color: #969ba0;
+}
+
+.likes {
+  background-color: #ebebeb;
+  width: 120px;
+  height: 40px;
+  border-radius: 60px;
+}
+
+.likes p {
+  font-size: 12px;
+  color: #2f4cdd;
+}
+
+.view-more p {
+  color: #2f4cdd;
+}
+
+/* Card 3 */
+.trending-items {
+  height: fit-content;
+}
+
+.trend-item {
+  margin-top: 20px;
+}
+
+.trend-item h3 {
+  font-size: 20px;
+}
+
+.trend-item p {
+  font-size: 12px;
+  color: #969ba0;
+}
+
+.trend-weekly {
+  background-color: #f9f9f9;
+  border: 5px solid #f9f9f9;
+  border-radius: 6px;
+  font-size: 14px;
+  padding: 10px 10px 10px 16px;
+  margin-top: 20px;
+  font-weight: 500;
+}
+
+.trending-menu {
+  margin: 1rem;
+  grid-template-columns: auto 1fr 1fr;
+}
+
+.ranking {
+  align-self: center;
+  font-size: 20px;
+  color: #969ba0;
+}
+
+.trending-food {
+  flex-direction: column;
+  margin-right: 30px;
+  gap: 17px;
+}
+
+.food-name {
+  font-size: 14px;
+  color: #232323;
+}
+
+.price {
+  color: #3e4954;
+  font-size: 12px;
+}
+
+.category {
+  color: #2f4cdd;
+  font-size: 12px;
+}
+
+.sales {
+  flex-direction: column;
+}
+
+.sales-count {
+  font-size: 24px;
+}
+
+.sales-percentage {
+  margin-top: 3px;
+  font-size: 14px;
+  color: #969ba0;
+}
+
+/* Card 4 */
+
+.favTitles {
+  width: 100%;
+}
+
+.section-selling-items {
+  height: fit-content;
+}
+
+.favMenus {
+  margin-top: 20px;
+}
+
+.favMenus h3 {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.favMenus p {
+  font-size: 12px;
+  color: #969ba0;
+}
+
+.prices {
+  margin-left: -20px;
+  color: #3e4954;
+  font-size: 20px;
+}
+
+.selling {
+  margin-left: -20px;
+}
+
+.serving-menu h3 {
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.serving-menu {
+  line-height: 2;
+}
+
+#food {
+  color: #2f4cdd;
+  font-size: 12px;
+}
+
+.serving-minutes {
+  font-size: 12px;
+  color: #969ba0;
+  margin-top: 10px;
+  word-spacing: 2px;
+}
+
+#menu-pizza {
+  color: #000000b8;
+}
+
+#mins {
+  color: #bec5ca;
+}
+
+#price-nr {
+  color: #697b8d;
+}
+
+/* Responsive Styles */
+
+@media (max-width: 1500px) {
+  .mainContent {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  header {
+    flex-direction: column;
+    align-items: start;
+    gap: 10px;
+  }
+
+  .menu-card {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 740px) {
+  .fav-chart {
+    flex-direction: column;
+    align-items: start;
+  }
+}
+
+@media (max-width: 680px) {
+  .menu-card {
+    grid-template-columns: 1fr;
+  }
+
+  .trending-menus {
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .trending-menu {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .selling,
+  .selling-menu {
+    flex-direction: column;
+  }
+
+  .trending-menu {
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 540px){
+  .card-orders{
+    flex-direction: column;
+    gap: 0px;
+    margin-bottom: 20px;
+    align-items: start;
+  }
+
+
+  #dataSales {
+   grid-template-columns: 1fr;
+  }
+
+  .favTitles {
+    flex-direction: column;
+    align-items: start;
+  }
+ 
+}
+
+@media (max-width: 480px) {
+  .content {
+    grid-template-columns: 1fr;
+  }
+}

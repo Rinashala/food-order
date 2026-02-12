@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Davur Admin Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="./assets/css/dashboard.css" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <!-- Aside bar  -->
+
+    <aside>
+        <article class="asideTopIcons">
+            <article class="asideLogoAndName">
+                <figure class="asideTopLogo">
+                    <img src="./assets/img/logo.png" alt="Logo" />
+                </figure>
+                <article class="asideTopName">
+                    <h1>Davur</h1>
+                </article>
+            </article>
+
+            <article class="asideTopIcon">
+                <span class="material-symbols-outlined cursorPointer menuIcon">
+                    menu
+                </span>
+                <article class="closeIcon">
+                    <span class="material-symbols-outlined"> close </span>
+                </article>
+            </article>
+        </article>
+
+        <a href="index.html">
+            <article class="asideLinks dFlex flexDirectionColumn gap10px">
+                <article class="asideLink padding20px activeAsideLink">
+                    <img src="./assets/img/ic_dashboard.png" alt="Dashboard" />
+                    <h1 class="active">Dashboard</h1>
+                    <article class="activeLink"></article>
+                </article>
+        </a>
+
+        <a href="orders.html">
+            <article class="asideLink padding20px asideLinkOrders">
+                <figure>
+                    <img src="./assets/img/ic_order.png" alt="Order " />
+                </figure>
+                <h1 class="fweight500">
+                    <p>Orders <span class="ordersNumber">25</span></p>
+                </h1>
+            </article>
+        </a>
+
+
+
+        <a href="review-page.html">
+            <article class="asideLink asideMenus padding20px dFlex justifyContentSpaceBetween">
+                <article class="asideMenusTextAndIcon">
+
+                    <img src="./assets/img/menus.png" alt="Menu" />
+
+
+                    <h1>Reviews</h1>
+
+                </article>
+                <img src="assets/img/ic_right_arrow.png" alt="Right Arrow" />
+            </article>
+        </a>
+
+        <a href="costumerPageList.html">
+            <article class="asideLink dFlex flexDirectionColumn padding20px">
+                <article class="dFlex justifyContentSpaceBetween">
+                    <article class="asideCustomersTextAndIcon">
+                        <img src="./assets/img/ic_customer.png" alt="Customer" />
+                        <h1>Customers</h1>
+                    </article>
+                    <img src="./assets/img/ic_bottom_arrow.png" class="Bottom Arrow" />
+                </article>
+                <article class="asideCustomersMoreLinks dFlex flexDirectionColumn">
+                    <a class="mainTextColor" href="#">Add New</a>
+                    <a class="mainTextColor" href="#">Members</a>
+                    <a class="mainTextColor" href="#">General Customers</a>
+                </article>
+            </article>
+        </a>
+
+        <a href="analytics.html">
+            <article class="asideLink padding20px dFlex justifyContentSpaceBetween">
+                <article class="asideAnalyticsTextAndIcon">
+                    <img src="./assets/img/ic_analytics.png" class="Analytics Logo" />
+                    <h1>Analytics</h1>
+                </article>
+                <img src="./assets/img/ic_right_arrow.png" class="Right Arrow Logo" />
+            </article>
+            </article>
+        </a>
+
+        <article class="asideMenu padding20px dFlex flexDirectionColumn gap20px">
+            <article class="asideAddMenusInfo">
+                <h4>Organize your menus through button below</h4>
+                <button class="cursorPointer">Add Menus</button>
+                <article class="asideAddMenusIcon">
+                    <img src="./assets/img/addMenusIcon.png" class="Add Menu Icon" />
+                </article>
+            </article>
+            <article class="asideAllRights dFlex flexDirectionColumn gap10px">
+                <h4 class="primaryColor">Davur Restaurant Admin Dashboard</h4>
+                <h6 class="primaryColor">@ 2020 All Rights Reserved</h6>
+
+                <p class="primaryColor">Made with love by Peterdraw</p>
+            </article>
+        </article>
+    </aside>
+
+    <div class="mainDiv">
+        <!-- Navbar -->
+        <nav class="navbar">
+            <form>
+                <input type="text" placeholder="Search here" name="search" />
+                <span class="material-symbols-outlined"> search </span>
+            </form>
+
+            <article class="navLinks dFlex gap10px">
+                <a href="#">About</a>
+                <a class="activeNavLink" href="#">Tools</a>
+                <a href="#">Help</a>
+            </article>
+
+            <section class="dFlex alignItemsCenter gap30px">
+                <article class="notificationIcon">
+                    <figure>
+                        <img src="./assets/img/ic_notification.png" alt="Notification" />
+                        <figcaption class="numberOfNotifications">
+                            <p>12</p>
+                        </figcaption>
+                    </figure>
+                </article>
+                <figure class="messageIcon">
+                    <img src="./assets/img/ic_chat.png" alt="Chat" />
+                    <figcaption class="numberOfMessages">
+                        <p>2</p>
+                    </figcaption>
+                </figure>
+                <figure class="giftIcon">
+                    <img src="./assets/img/ic_gift.png" alt="Gift" />
+                    <figcaption class="numberOfGiftIcon">
+                        <p>2</p>
+                    </figcaption>
+                </figure>
+                <figure class="settingsIcon">
+                    <img src="./assets/img/ic_setting.png" alt="Settings" />
+                    <figcaption class="statusOfSettings">
+                        <p>!</p>
+                    </figcaption>
+                </figure>
+                <article class="profileIcon">
+                    <p class="colorWhite">Hello, Samuel</p>
+                    <figure class="profileIconImage">
+                        <img src="./assets/img/profileImage.png" alt="Profile" />
+                    </figure>
+                </article>
+                <figure class="profileIconOnly">
+                    <img src="./assets/img/profileImage.png" alt="Profile" />
+                </figure>
+            </section>
+        </nav>
+        <!-- End of Navbar
+        
+        <-- Enter your page content here -->
+
+        <main class="homeContent">
+            <section class="sectionTitle dFlex justifyContentSpaceBetween alignItemsCenter">
+                <article class="sectionTitleText">
+                    <h1 class="fweight500">Dashboard</h1>
+                    <p class="primaryColor">Welcome to Davur Admin!</p>
+                </article>
+                <article class="date dFlex alignItemsCenter gap10px">
+                    <figure>
+                        <img src="./assets/img/ic_calendar.png" width="25px" height="25px" alt="Calendar" />
+                    </figure>
+                    <article class="dFlex flexDirectionColumn justifyContentCenter">
+                        <h4 class="fweight500">Filter Periode</h4>
+                        <p class="primaryColor fweight500">4 June 2020 - 4 July 2020</p>
+                    </article>
+                    <figure>
+                        <img src="./assets/img/ic_right_arrow.png" alt="Right Arrow" />
+                    </figure>
+                </article>
+            </section>
+
+            <section class="cardContainer dflex gap30px">
+                <article class="card bgWhite padding20px dflex alignItemsCenter">
+                    <figure class="cardIcon dFlex alignItemsCenter justifyContentCenter">
+                        <img src="./assets/img/ic_menus.png" alt="Menu" />
+                    </figure>
+                    <article class="cardContent gap10px dflex flexDirectionColumn alignStart">
+                        <h1 class="fweight500 fontSize2rem">56</h1>
+                        <p class="fweight500">Total Menus</p>
+                        <article class="cardContentChart dFlex">
+                            <span class="material-symbols-outlined colorGreen">
+                                show_chart
+                            </span>
+                            <p class="primaryColor">4% (30days)</p>
+                        </article>
+                    </article>
+                </article>
+                <article class="card bgWhite padding20px dflex alignItemsCenter">
+                    <figure class="cardIcon dFlex alignItemsCenter justifyContentCenter">
+                        <img src="./assets/img/ic_dollar.png" alt="Dollar" />
+                    </figure>
+                    <article class="cardContent dflex flexDirectionColumn alignStart gap10px">
+                        <h1 class="fweight500 fontSize2rem">126k</h1>
+                        <p class="fweight500">Total Menus</p>
+                        <article class="cardContentChart dFlex">
+                            <span class="material-symbols-outlined colorRed">
+                                trending_down
+                            </span>
+                            <p class="primaryColor">4% (30days)</p>
+                        </article>
+                    </article>
+                </article>
+                <article class="card bgWhite padding20px dflex alignItemsCenter">
+                    <figure class="cardIcon dFlex alignItemsCenter justifyContentCenter">
+                        <img src="./assets/img/ic_orders.png" alt="Orders" />
+                    </figure>
+                    <article class="cardContent dflex flexDirectionColumn alignStart gap10px">
+                        <h1 class="fweight500 fontSize2rem">279</h1>
+                        <p class="fweight500">Total Menus</p>
+                        <article class="cardContentChart dFlex">
+                            <span class="material-symbols-outlined colorGreen">
+                                show_chart
+                            </span>
+                            <p class="primaryColor">4% (30days)</p>
+                        </article>
+                    </article>
+                </article>
+                <article class="card bgWhite padding20px dflex alignItemsCenter">
+                    <figure class="cardIcon dFlex alignItemsCenter justifyContentCenter">
+                        <img src="./assets/img/ic_customers.png" alt="Cusomters" />
+                    </figure>
+                    <article class="cardContent dflex flexDirectionColumn alignStart gap10px">
+                        <h1 class="fweight500 fontSize2rem">65</h1>
+                        <p class="fweight500">Total Menus</p>
+                        <article class="cardContentChart dFlex">
+                            <span class="material-symbols-outlined colorGreen">
+                                show_chart
+                            </span>
+                            <p class="primaryColor">4% (30days)</p>
+                        </article>
+                    </article>
+                </article>
+            </section>
+
+            <section class="ordersAndRevenue">
+                <section class="ordersSummary dFlex flexDirectionColumn gap30px padding20px">
+                    <article class="ordersSummaryTitleContainer dFlex justifyContentSpaceBetween alignItemsCenter">
+                        <article class="ordersSummaryTitle">
+                            <h1 class="fweight500">Orders Summary</h1>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                        </article>
+                        <article id="ordersButtons" class="ordersSummaryButtons dFlex">
+                            <!-- added with js -->
+                        </article>
+                    </article>
+                    <article class="newOrders dFlex justifyContentSpaceBetween alignItemsCenter">
+                        <article class="newOrdersInfo dFlex alignItemsCenter gap10px">
+                            <h4 class="dFlex alignItemsCenter justifyContentCenter fontSize1rem">
+                                25
+                            </h4>
+                            <h6 class="fweight500 fontSize1rem">New Orders</h6>
+                            <article class="greenCircle"></article>
+                        </article>
+                        <article class="manageOrdersIcon dFlex alignItemsCenter gap10px">
+                            <a href="#">Manage Orders</a>
+                            <span class="material-symbols-outlined">
+                                arrow_forward_ios
+                            </span>
+                        </article>
+                    </article>
+                    <article id="ordersStatusContainer" class="ordersStatusContainer">
+                        <!-- added with js -->
+                    </article>
+
+                    <div class="orderChartContainer">
+                        <canvas class="orderChartCanvas" id="ordersChart"></canvas>
+                    </div>
+                </section>
+                <section class="revenueSection bgWhite dFlex flexDirectionColumn gap10px padding20px">
+                    <article class="revenueTitleTextAndSelectOption dFlex justifyContentSpaceBetween alignItemsCenter">
+                        <article class="revenueTitleText">
+                            <h1 class="fweight500">Revenue</h1>
+                            <p class="primaryColor">
+                                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                                Assumenda, cupiditate?
+                            </p>
+                        </article>
+                        <article class="revenueSelectOption">
+                            <select>
+                                <option>Monthly</option>
+                            </select>
+                        </article>
+                    </article>
+                    <div class="revenueChartContainer">
+                        <canvas id="revenueCanvas"></canvas>
+                    </div>
+                </section>
+            </section>
+
+            <section class="customerMapAndDashboardLayout gap30px">
+                <article class="customerMap padding20px bgWhite">
+                    <article class="customerMapText dFlex justifyContentSpaceBetween alignItemsCenter">
+                        <article class="customerMapTitle">
+                            <h1 class="fweight500">Customer Map</h1>
+                            <p>Lorem ipsum dolor sit amet consectetur.</p>
+                        </article>
+                        <article id="customerMapButtons" class="ordersSummaryButtons dFlex">
+                            <!-- added with js -->
+                        </article>
+                    </article>
+                    <div class="customerMapChart">
+                        <canvas class="customerMapChartCanvas" id="customerChart"></canvas>
+                    </div>
+                </article>
+
+                <article
+                    class="manageDashboardSection padding20px dFlex flexDirectionColumn justifyContentCenter gap10px">
+                    <img src="./assets/img/icon_group.png" />
+                    <h1 class="colorWhite">Manage</h1>
+                    <h1 class="colorWhite">Dashboad Layout</h1>
+                    <article class="dashboardTextAndArrow dFlex justifyContentSpaceBetween alignItemsCenter colorWhite">
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+                        <span class="material-symbols-outlined arrowIcon cursorPointer">
+                            arrow_right_alt
+                        </span>
+                    </article>
+                </article>
+            </section>
+        </main>
+
+        <!-- End of page content -->
+    </div>
+
+
+    <script type="module" src="./assets/js/dashboard/orders.js"></script>
+    <script type="module" src="./assets/js/dashboard/customer.js"></script>
+    <script src="./assets/js/dashboard/revenue.js"></script>
+</body>
+
+</html>

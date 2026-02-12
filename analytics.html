@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/analytics.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+</head>
+
+<body>
+
+    <!-- Aside bar  -->
+
+    <aside>
+        <article class="asideTopIcons">
+            <article class="asideLogoAndName">
+                <figure class="asideTopLogo">
+                    <img src="./assets/img/logo.png" alt="Logo" />
+                </figure>
+                <article class="asideTopName">
+                    <h1>Davur</h1>
+                </article>
+            </article>
+
+            <article class="asideTopIcon">
+                <span class="material-symbols-outlined cursorPointer menuIcon">
+                    menu
+                </span>
+                <article class="closeIcon">
+                    <span class="material-symbols-outlined"> close </span>
+                </article>
+            </article>
+        </article>
+
+        <a href="index.html">
+            <article class="asideLinks dFlex flexDirectionColumn gap10px">
+                <article class="asideLink padding20px">
+                    <img src="./assets/img/ic_dashboard.png" alt="Dashboard" />
+                    <h1>Dashboard</h1>
+                </article>
+        </a>
+
+        <a href="orders.html">
+            <article class="asideLink padding20px asideLinkOrders">
+                <figure>
+                    <img src="./assets/img/ic_order.png" alt="Order " />
+                </figure>
+                <h1 class="fweight500">
+                    <p>Orders <span class="ordersNumber">25</span></p>
+                </h1>
+            </article>
+        </a>
+
+
+
+        <a href="review-page.html">
+            <article class="asideLink asideMenus padding20px dFlex justifyContentSpaceBetween">
+                <article class="asideMenusTextAndIcon">
+
+                    <img src="./assets/img/menus.png" alt="Menu" />
+
+
+                    <h1>Reviews</h1>
+
+                </article>
+                <img src="assets/img/ic_right_arrow.png" alt="Right Arrow" />
+            </article>
+        </a>
+
+        <a href="costumerPageList.html">
+            <article class="asideLink dFlex flexDirectionColumn padding20px">
+                <article class="dFlex justifyContentSpaceBetween">
+                    <article class="asideCustomersTextAndIcon">
+                        <img src="./assets/img/ic_customer.png" alt="Customer" />
+                        <h1>Customers</h1>
+                    </article>
+                    <img src="./assets/img/ic_bottom_arrow.png" class="Bottom Arrow" />
+                </article>
+                <article class="asideCustomersMoreLinks dFlex flexDirectionColumn">
+                    <a class="mainTextColor" href="#">Add New</a>
+                    <a class="mainTextColor" href="#">Members</a>
+                    <a class="mainTextColor" href="#">General Customers</a>
+                </article>
+            </article>
+        </a>
+
+        <a href="analytics.html">
+            <article class="asideLink padding20px dFlex justifyContentSpaceBetween">
+                <article class="asideAnalyticsTextAndIcon">
+                    <img src="./assets/img/ic_analytics.png" class="Analytics Logo" />
+                    <h1 class="active">Analytics</h1>
+                </article>
+                <article class="activeLink"></article>
+                <img src="./assets/img/ic_right_arrow.png" class="Right Arrow Logo" />
+            </article>
+            </article>
+        </a>
+
+        <article class="asideMenu padding20px dFlex flexDirectionColumn gap20px">
+            <article class="asideAddMenusInfo">
+                <h4>Organize your menus through button below</h4>
+                <button class="cursorPointer">Add Menus</button>
+                <article class="asideAddMenusIcon">
+                    <img src="./assets/img/addMenusIcon.png" class="Add Menu Icon" />
+                </article>
+            </article>
+            <article class="asideAllRights dFlex flexDirectionColumn gap10px">
+                <h4 class="primaryColor">Davur Restaurant Admin Dashboard</h4>
+                <h6 class="primaryColor">@ 2020 All Rights Reserved</h6>
+
+                <p class="primaryColor">Made with love by Peterdraw</p>
+            </article>
+        </article>
+    </aside>
+
+
+
+    <div class="mainDiv">
+
+        <!-- Navbar -->
+        <nav class="navbar">
+
+            <form>
+                <input type="text" placeholder="Search here" name="search">
+                <span class="material-symbols-outlined">
+                    search
+                </span>
+            </form>
+
+
+            <article class="navLinks dFlex gap10px">
+                <a href="#">About</a>
+                <a class="activeNavLink" href="#">Tools</a>
+                <a href="#">Help</a>
+            </article>
+
+            <section class="dFlex alignItemsCenter gap30px">
+                <article class="notificationIcon">
+                    <figure>
+                        <img src="/assets/img/ic_notification.png" alt="Notification" />
+                        <figcaption class="numberOfNotifications">
+                            <p>12</p>
+                        </figcaption>
+                    </figure>
+                </article>
+                <figure class="messageIcon">
+                    <img src="./assets/img/ic_chat.png" alt="Chat" />
+                    <figcaption class="numberOfMessages">
+                        <p>2</p>
+                    </figcaption>
+                </figure>
+                <figure class="giftIcon">
+                    <img src="/assets/img/ic_gift.png" alt="Gift" />
+                    <figcaption class="numberOfGiftIcon">
+                        <p>2</p>
+                    </figcaption>
+                </figure>
+                <figure class="settingsIcon">
+                    <img src="/assets/img/ic_setting.png" alt="Settings" />
+                    <figcaption class="statusOfSettings">
+                        <p>!</p>
+                    </figcaption>
+                </figure>
+                <article class="profileIcon">
+                    <p class="colorWhite">Hello, Samuel</p>
+                    <figure class="profileIconImage">
+                        <img src="/assets/img/profileImage.png" alt="Profile">
+                    </figure>
+                </article>
+                <figure class="profileIconOnly">
+                    <img src="/assets/img/profileImage.png" alt="Profile">
+                </figure>
+            </section>
+
+        </nav>
+        <!-- End of Navbar
+        
+        <-- Enter your page content here -->
+
+        <div class="padding20px dFlex flexDirectionColumn gap30px">
+
+            <header class="dFlex justifyContentSpaceBetween">
+                <div class="header-analytics">
+                    <h1 class="fweight500">Analytics</h1>
+                    <p class="primaryColor">Here is your restaurant summary with graph view</p>
+                </div>
+
+                <div class="date-header dFlex alignItemsCenter gap20px">
+                    <img id="date-img" src="assets/img/analytics/date.png" alt="date" width="28" height="28">
+                    <div class="filter">
+                        <h3>Filter Periode</h3>
+                        <p>4 June 2020 - 4 July 2020</p>
+
+                    </div>
+                    <img id="arrow-img" src="assets/img/analytics/arrow.png" alt="Arrow" width="15px" height="auto">
+                </div>
+            </header>
+
+
+            <div class="mainContent dGrid gridTwoColumns gap30px">
+                <div>
+                    <!-- Card 1 -->
+                    <section class="padding20px bRadius20px gap20px bgWhite">
+                        <div class="card-orders justifyContentSpaceBetween alignItemsCenter dFlex gap20px">
+                            <div class="card-chart">
+                                <h3>Chart Orders</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur</p>
+                            </div>
+                            <div id="buttons" class="card-calendar dFlex alignItemsCenter textAlignCenter">
+                                <!-- rendered with js -->
+                            </div>
+                        </div>
+                        <div class="gap20px">
+                            <div id="dataSales" class="dGrid gridTwoColumns gap20px sales-stats">
+                                <!-- <div>
+                                    <figure class=" dFlex gap10px textAlignCenter">
+                                        <img src="./assets/img/analytics/chart.png" alt="" width="20px">
+                                        <h4>275k</h4>
+                                    </figure>
+                                    <p>Total Sales</p>
+                                </div>
+                                <div>
+                                    <figure class="dFlex gap10px textAlignCenter ">
+                                        <img src="./assets/img/analytics/chart.png" alt="" width="20px">
+                                        <h4>1,245</h4>
+                                    </figure>
+                                    <p>Avg.Sales per day</p>
+                                </div> -->
+                            </div>
+                            <div class="analyticsOrderChartContainter">
+                                <canvas class="analyticsOrderChart" id="analyticsOrdersChart"></canvas>
+                            </div>
+                        </div>
+                    </section>
+
+
+                    <!-- Card 2 -->
+                    <section class="section-favorite padding20px bRadius20px">
+                        <div class="bRadius20px bgWhite">
+                            <div class="fav-orders dFlex alignItemsCenter gap20px">
+                                <div class="fav-chart dFlex justifyContentSpaceBetween">
+                                    <div class="fav-items">
+                                        <h3>Most Favorites Items</h3>
+                                        <p>Lorem ipsum dolor sit amet, consectetur</p>
+                                    </div>
+                                    <div id="filterFavoriteItems"
+                                        class="card-week textAlignCenter alignItemsCenter dFlex gap10px">
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="favoriteItems"
+                                class="menu-card dGrid alignItemsCenter justifyContentCenter padding20px">
+                                <!-- <div class="menu  alignItemsCenter dGrid justifyContentCenter">
+                                    <div class="menu-item">
+                                        <img src="assets/img/analytics/placeholder1.png" alt="placeholder-img">
+                                        <br>
+                                        <p>Mozarella Pizza with <br> Random Topping</p>
+                                    </div>
+                                    <div class="rating dFlex gap20px">
+                                        <img src="assets/img/analytics/rating.png" alt="rating-img">
+                                        <p>(454 revies)</p>
+                                    </div>
+                                    <div class="likes gap10px justifyContentCenter dFlex alignItemsCenter">
+                                        <img src="assets/img/analytics/heart.png" alt="heart-img" width="24px"
+                                            height="24px">
+                                        <p>256k Like it</p>
+                                    </div>
+                                </div>
+                                <div class="menu  alignItemsCenter dGrid justifyContentCenter">
+
+                                    <div class="menu-item">
+                                        <img src="assets/img/analytics/placeholder1.png" alt="placeholder-img">
+                                        <br>
+                                        <p>Mozarella Pizza with <br> Random Topping</p>
+                                    </div>
+                                    <div class="rating dFlex gap20px">
+                                        <img src="assets/img/analytics/rating.png" alt="rating-img">
+                                        <p>(454 revies)</p>
+                                    </div>
+                                    <div class="likes gap10px justifyContentCenter dFlex alignItemsCenter">
+                                        <img src="assets/img/analytics/heart.png" alt="heart-img" width="24px"
+                                            height="24px">
+                                        <p>256k Like it</p>
+                                    </div>
+                                </div>
+
+                                <div class="menu  alignItemsCenter dGrid justifyContentCenter">
+
+                                    <div class="menu-item">
+                                        <img src="assets/img/analytics/placeholder1.png" alt="placeholder-img">
+                                        <br>
+                                        <p>Mozarella Pizza with <br> Random Topping</p>
+                                    </div>
+                                    <div class="rating dFlex gap20px">
+                                        <img src="assets/img/analytics/rating.png" alt="rating-img">
+                                        <p>(454 revies)</p>
+                                    </div>
+                                    <div class="likes gap10px justifyContentCenter dFlex alignItemsCenter">
+                                        <img src="assets/img/analytics/heart.png" alt="heart-img" width="24px"
+                                            height="24px">
+                                        <p>256k Like it</p>
+                                    </div>
+                                </div>
+
+                                <div class="menu  alignItemsCenter dGrid justifyContentCenter">
+
+                                    <div class="menu-item">
+                                        <img src="assets/img/analytics/placeholder1.png" alt="placeholder-img">
+                                        <br>
+                                        <p>Mozarella Pizza with <br> Random Topping</p>
+                                    </div>
+                                    <div class="rating dFlex gap20px">
+                                        <img src="assets/img/analytics/rating.png" alt="rating-img">
+                                        <p>(454 revies)</p>
+                                    </div>
+                                    <div class="likes gap10px justifyContentCenter dFlex alignItemsCenter">
+                                        <img src="assets/img/analytics/heart.png" alt="heart-img" width="24px"
+                                            height="24px">
+                                        <p>256k Like it</p>
+                                    </div>
+                                </div>
+
+                                <div class="menu  alignItemsCenter dGrid justifyContentCenter">
+
+                                    <div class="menu-item">
+                                        <img src="assets/img/analytics/placeholder1.png" alt="placeholder-img">
+                                        <br>
+                                        <p>Mozarella Pizza with <br> Random Topping</p>
+                                    </div>
+                                    <div class="rating dFlex gap20px">
+                                        <img src="assets/img/analytics/rating.png" alt="rating-img">
+                                        <p>(454 revies)</p>
+                                    </div>
+                                    <div class="likes gap10px justifyContentCenter dFlex alignItemsCenter">
+                                        <img src="assets/img/analytics/heart.png" alt="heart-img" width="24px"
+                                            height="24px">
+                                        <p>256k Like it</p>
+                                    </div>
+                                </div>
+
+                                <div class="menu  alignItemsCenter dGrid justifyContentCenter">
+
+                                    <div class="menu-item">
+                                        <img src="assets/img/analytics/placeholder1.png" alt="placeholder-img">
+                                        <br>
+                                        <p>Mozarella Pizza with <br> Random Topping</p>
+                                    </div>
+                                    <div class="rating dFlex gap20px">
+                                        <img src="assets/img/analytics/rating.png" alt="rating-img">
+                                        <p>(454 revies)</p>
+                                    </div>
+                                    <div class="likes gap10px justifyContentCenter dFlex alignItemsCenter">
+                                        <img src="assets/img/analytics/heart.png" alt="heart-img" width="24px"
+                                            height="24px">
+                                        <p>256k Like it</p>
+                                    </div>
+                                </div> -->
+
+                            </div>
+
+                        </div>
+                    </section>
+                </div>
+
+
+                <div class="dFlex  flexDirectionColumn gap30px favoritesAndSellingItems">
+                    <!-- Card 3 -->
+                    <section class="bgWhite trending-items bRadius20px padding20px ">
+                        <div class="trending-menus dFlex justifyContentSpaceBetween">
+                            <div class="trend-item">
+                                <h3>&#128293; Trending Items</h3>
+                                <p>Lorem ipsum dolor sit amet, consectetur</p>
+                            </div>
+                            <div class="trend-weekly">
+                                <select id="selectTrending">
+                                    <option value="">All</option>
+                                    <option value="weekly">Weekly</option>
+                                    <option value="monthly">Monthly</option>
+                                </select>
+                            </div>
+                        </div>
+
+
+                        <div id="trending-items">
+                            <!-- <div class="trending-menu dGrid justifyContentSpaceBetween gap20px">
+                                <p class="ranking ">#1</p>
+                                <div class="dFlex  gap20px">
+                                    <img src=" assets/img/analytics/placeholder.png" alt="img" width="87px" height="87px">
+                                    <div class="trending-food dFlex">
+                                        <p class="food-name fweight600">Tuna soup spinach with <br> Himalayan salt</p>
+                                        <div class="dFlex gap20px">
+                                            <p class="price">$12.56</p>
+                                            <p class="category">MAIN COURSE</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sales dFlex alignItemsCenter">
+                                    <div class=" dFlex alignItemsCenter gap10px">
+                                        <img src="assets/img/analytics/graph1.png" alt="graph-img">
+                                        <p class="sales-count fweight600">524</p>
+                                    </div>
+                                    <p class="sales-percentage">Sales (12%)</p>
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="trending-menu dGrid justifyContentSpaceBetween gap20px">
+                                <p class="ranking ">#2</p>
+                                <div class="dFlex  gap20px">
+                                    <img src=" assets/img/analytics/placeholder.png" alt="img" width="87px" height="87px">
+                                    <div class="trending-food dFlex">
+                                        <p class="food-name fweight600">Tuna soup spinach with <br> Himalayan salt</p>
+                                        <div class="dFlex gap20px">
+                                            <p class="price">$12.56</p>
+                                            <p class="category">MAIN COURSE</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sales dFlex alignItemsCenter">
+                                    <div class=" dFlex alignItemsCenter gap10px">
+                                        <img src="assets/img/analytics/graph2.png" alt="graph-img">
+                                        <p class="sales-count fweight600">524</p>
+                                    </div>
+                                    <p class="sales-percentage">Sales (12%)</p>
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="trending-menu dGrid justifyContentSpaceBetween gap20px">
+                                <p class="ranking ">#3</p>
+                                <div class="dFlex  gap20px">
+                                    <img src=" assets/img/analytics/placeholder.png" alt="img" width="87px" height="87px">
+                                    <div class="trending-food dFlex">
+                                        <p class="food-name fweight600">Tuna soup spinach with <br> Himalayan salt</p>
+                                        <div class="dFlex gap20px">
+                                            <p class="price">$12.56</p>
+                                            <p class="category">MAIN COURSE</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sales dFlex alignItemsCenter">
+                                    <div class=" dFlex alignItemsCenter gap10px">
+                                        <img src="assets/img/analytics/graph1.png" alt="graph-img">
+                                        <p class="sales-count fweight600">524</p>
+                                    </div>
+                                    <p class="sales-percentage">Sales (12%)</p>
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="trending-menu dGrid justifyContentSpaceBetween gap20px">
+                                <p class="ranking ">#4</p>
+                                <div class="dFlex  gap20px">
+                                    <img src=" assets/img/analytics/placeholder.png" alt="img" width="87px" height="87px">
+                                    <div class="trending-food dFlex">
+                                        <p class="food-name fweight600">Tuna soup spinach with <br> Himalayan salt</p>
+                                        <div class="dFlex gap20px">
+                                            <p class="price">$12.56</p>
+                                            <p class="category">MAIN COURSE</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sales dFlex alignItemsCenter">
+                                    <div class=" dFlex alignItemsCenter gap10px">
+                                        <img src="assets/img/analytics/graph2.png" alt="graph-img">
+                                        <p class="sales-count fweight600">524</p>
+                                    </div>
+                                    <p class="sales-percentage">Sales (12%)</p>
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="trending-menu dGrid justifyContentSpaceBetween gap20px">
+                                <p class="ranking ">#5</p>
+                                <div class="dFlex  gap20px">
+                                    <img src=" assets/img/analytics/placeholder.png" alt="img" width="87px" height="87px">
+                                    <div class="trending-food dFlex">
+                                        <p class="food-name fweight600">Tuna soup spinach with <br> Himalayan salt</p>
+                                        <div class="dFlex gap20px">
+                                            <p class="price">$12.56</p>
+                                            <p class="category">MAIN COURSE</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="sales dFlex alignItemsCenter">
+                                    <div class=" dFlex alignItemsCenter gap10px">
+                                        <img src="assets/img/analytics/graph1.png" alt="graph-img">
+                                        <p class="sales-count fweight600">524</p>
+                                    </div>
+                                    <p class="sales-percentage">Sales (12%)</p>
+                                </div>
+                            </div> -->
+                        </div>
+                    </section>
+                    <!-- Card 4 -->
+                    <section class="section-selling-items bRadius20px bgWhite  padding20px">
+                        <div class="card-selling bgWhite bRadius20px">
+                            <div class="fav-services alignItemsCenter dFlex">
+                                <div class="favTitles dFlex justifyContentSpaceBetween">
+                                    <div class="favMenus">
+                                        <h3>Most Selling Items</h3>
+                                        <p>Lorem ipsum dolor sit amet, consectetur</p>
+                                    </div>
+                                    <div id="sellingItemsButtons"
+                                        class="card-week textAlignCenter alignItemsCenter dFlex gap10px">
+
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div id="sellingItems" class="selling-items-container">
+                                <!-- <div class="selling-menu dFlex justifyContentSpaceBetween padding20px">
+                                <div class="selling dFlex gap20px">
+                                    <img src="assets/img/analytics/placeholder.png" alt="placeholder-img">
+                                    <div class="menu-minutes">
+                                        <div class="serving-menu">
+                                            <h3>Medium Spicy Spagethi Italiano</h3>
+                                            <p id="food">SPAGETHI</p>
+                                            <div class="serving-minutes">
+                                                <p>Serves for 4 Person | 24mins</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="prices dFlex alignItemsCenter fweight600 gap10px">
+                                    <p id="price-category">$12.56</p>
+                                    <img src="assets/img/analytics/three-dots.png" alt="dots-image" width="20px"
+                                        height="20px">
+                                </div>
+                            </div>
+
+                            <div class="selling-menu dFlex justifyContentSpaceBetween padding20px">
+                                <div class="selling dFlex gap20px">
+                                    <img src="assets/img/analytics/placeholder.png" alt="placeholder-img">
+                                    <div class="menu-minutes">
+                                        <div class="serving-menu">
+                                            <h3>Medium Spicy Spagethi Italiano</h3>
+                                            <p id="food">SPAGETHI</p>
+                                            <div class="serving-minutes">
+                                                <p>Serves for 4 Person | 24mins</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="prices dFlex alignItemsCenter fweight600 gap10px">
+                                    <p id="price-category">$12.56</p>
+                                    <img src="assets/img/analytics/three-dots.png" alt="dots-image" width="20px"
+                                        height="20px">
+                                </div>
+                            </div>
+
+                            <div class="selling-menu dFlex justifyContentSpaceBetween padding20px">
+                                <div class="selling dFlex gap20px">
+                                    <img src="assets/img/analytics/placeholder.png" alt="placeholder-img">
+                                    <div class="menu-minutes">
+                                        <div class="serving-menu">
+                                            <h3>Medium Spicy Spagethi Italiano</h3>
+                                            <p id="food">SPAGETHI</p>
+                                            <div class="serving-minutes">
+                                                <p>Serves for 4 Person | 24mins</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="prices dFlex alignItemsCenter fweight600 gap10px">
+                                    <p>$12.56</p>
+                                    <img src="assets/img/analytics/three-dots.png" alt="dots-image" width="20px"
+                                        height="20px">
+                                </div>
+                            </div>
+                            <div class="selling-menu dFlex justifyContentSpaceBetween padding20px">
+                                <div class="selling dFlex gap20px">
+                                    <img src="assets/img/analytics/placeholder.png" alt="placeholder-img">
+                                    <div class="menu-minutes">
+                                        <div class="serving-menu">
+                                            <h3>Medium Spicy Spagethi Italiano</h3>
+                                            <p id="food">SPAGETHI</p>
+                                            <div class="serving-minutes">
+                                                <p>Serves for 4 Person | 24mins</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="prices dFlex alignItemsCenter fweight600 gap10px">
+                                    <p id="price-category">$12.56</p>
+                                    <img src="assets/img/analytics/three-dots.png" alt="dots-image" width="20px"
+                                        height="20px">
+                                </div>
+                            </div>
+
+                            <div class="selling-menu dFlex justifyContentSpaceBetween padding20px">
+                                <div class="selling dFlex gap20px">
+                                    <img src="assets/img/analytics/placeholder.png" alt="placeholder-img">
+                                    <div class="menu-minutes">
+                                        <div class="serving-menu">
+                                            <h3>Medium Spicy Spagethi Italiano</h3>
+                                            <p id="food">SPAGETHI</p>
+                                            <div class="serving-minutes">
+                                                <p>Serves for 4 Person | 24mins</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="prices dFlex alignItemsCenter fweight600 gap10px">
+                                    <p>$12.56</p>
+                                    <img src="assets/img/analytics/three-dots.png" alt="dots-image" width="20px"
+                                        height="20px">
+                                </div>
+                            </div> -->
+                            </div>
+
+                        </div>
+                    </section>
+                </div>
+            </div>
+
+
+
+        </div>
+    </div>
+
+    <!-- End of page content -->
+
+
+    </div>
+
+
+
+
+    <script type="module" src="./assets/js/analytics/trending-items.js"></script>
+    <script type="module" src="./assets/js/analytics/favorite-items.js"></script>
+    <script type="module" src="./assets/js/analytics/most-selling-items.js"></script>
+    <script src="./assets/js/analytics/orders-chart.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,285 @@
+/* GLOBAL */
+a {
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+.bgGrayStatus {
+    background-color: #C0C0C0;
+}
+
+.bgBlueStatus {
+    background-color: #2F4CDD;
+}
+
+
+.dGrid {
+    display: grid;
+}
+
+.gap50px {
+    gap: 50px;
+}
+
+.f10px {
+    font-size: 10px;
+}
+
+/* MAIN CONTENT */
+
+.mainDiv {
+   display: grid !important;
+   grid-template-columns: 1fr 1fr;
+   gap: 20px;
+   padding: 20px;
+}
+
+
+
+.order {
+    border-bottom: 1px solid rgb(228, 223, 223);
+}
+
+
+
+.OrderDetailsPage {
+    display: flex;
+    flex-direction: column;
+    background-color: #F9F9F9;
+
+}
+
+
+.OnDelivery {
+    background-color: #B519EC;
+    border-radius: 15px;
+    width: 200px;
+    height: 40px;
+    font-size: 20px;
+    color: white;
+}
+
+.pageTitle {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.thunderIcon {
+    width: 28px;
+    height: 28px;
+}
+
+.arrowIcon {
+    width: 24px;
+    height: 24px;
+}
+
+.costumerSection {  
+    position: relative;
+    padding: 20px;
+    border-radius: 25px;
+    background-color: white;
+    
+}
+
+
+.costumer {
+    color: #2F4CDD;
+    background-color: #2F4CDD21;
+    border-radius: 6px;
+}
+
+.NoteOrderContainer {
+    background-color: #3E4954;
+    border-radius: 20px;
+}
+
+.noteOrder {
+    color: white;
+}
+
+.DeliverSection {
+    background-color: #FF6D4D;
+    color: white;
+    border-radius: 20px;
+}
+
+.NoteOrderContainerTitle {
+    font-size: 18px;
+    font-weight: 600;
+    padding-bottom: 20px;
+}
+
+.NoteOrderContainerDscp {
+    font-size: 14px;
+}
+
+.TimelineSection {
+    border-radius: 20px;
+    background-color: white;
+}
+
+.TimelineSectionTitle {
+    font-size: 20px;
+}
+
+.TimelineSection li {
+    padding: 20px;
+    color: #3E4954;
+    font-size: 18px;
+}
+
+.ItemsSection {
+    background-color: white;
+    border-radius: 20px;
+}
+
+.ItemsOrderTitles {
+    grid-template-columns: 1fr 1fr;
+    padding: 25px;
+}
+
+.imageProduct img {
+    width: 60px;
+    object-fit: cover;
+}
+
+.MCtext {
+    color: #2F4CDD;
+    font-size: 12px;
+    line-height: 24px;
+    font-weight: 500;
+}
+
+.ItemName {
+    font-size: 12px;
+    line-height: 24px;
+    font-weight: 500;
+}
+
+.ratingreviews {
+    width: 168px;
+    height: 24px;
+}
+
+.x-circle {
+    width: 24px;
+    height: 24px;
+}
+
+.justifyContentSpaceAround {
+    justify-content: space-around;
+}
+
+.TrackOrderSection {
+    background-color: white;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.priceSection {
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 20px;
+}
+
+.deliverBySection {
+    grid-template-columns: 1fr 1fr;
+}
+
+.grey {
+    color: #8D8D8D;
+    font-size: 12px;
+}
+
+.trackOrderIcon {
+    width: 35px;
+    height: 35px;
+    background-color: red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #2F4CDD;
+    border-radius: 100%;
+    padding: 5px;
+}
+
+
+.deliveryProfileSection {
+    justify-content: flex-start;
+}
+
+
+.progressStatus {
+    width: 2px;
+    height: 80px;
+    position: relative;
+
+}
+
+.progressDot {
+    position: absolute;
+    top: -10px;
+    left: -9px;
+}
+
+
+/* RESPONSIVE SCREENS */
+
+
+@media (max-width: 950px) {
+
+    .mainDiv {
+        grid-template-columns: 1fr;
+    }
+
+    .deliverBySection {
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 600px) {
+    .telephoneAndTime {
+        flex-direction: column;
+        align-items: start;
+    }
+
+    .orderDetailPageTitle {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .priceSection {
+        margin-top: 10px;
+    }
+
+    .itemsText {
+        display: none;
+    }
+
+}
+
+@media (max-width: 700px) {
+    .ItemsOrderTitles {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .order {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .telephoneAndTime {
+        flex-direction: column;
+        align-items: start;
+    }
+
+
+}

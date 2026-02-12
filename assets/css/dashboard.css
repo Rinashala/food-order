@@ -1,0 +1,345 @@
+
+.customerMapChart {
+  width: 100% !important;
+  height: 400px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+
+.orderChartContainer {
+  max-width: 700px !important;
+  max-width: 400px;
+  margin: 0 auto;
+
+}
+
+.revenueChartContainer {
+  height: 100%;
+}
+
+#revenueCanvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+
+.activeButton {
+  width: 100% !important;
+  height: auto !important;
+  display: block;
+}
+
+.colorGreen {
+  color: #2bc155ba;
+}
+
+.colorRed {
+  color: #f84e4eba;
+}
+
+.iconColor {
+  color: #2f4cdd;
+}
+
+.homeContent {
+  background-color: #F9F9F9;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+
+.sectionTitle h1 {
+  font-weight: 600;
+}
+
+
+.date {
+  background-color: #f4f5f9;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.date p {
+  color: #3e4954;
+}
+
+.icon {
+  background-color: #dee4ff;
+  padding: 20px;
+  border-radius: 50%;
+}
+
+.cardContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 10px;
+}
+
+.card {
+  border: 1px solid #3e49540a;
+  box-shadow: 1px 1px 1px 1px #3e49540a;
+  gap: 10px;
+  border-radius: 20px;
+  padding: 10px;
+  display: flex;
+}
+
+
+.cardIcon {
+  background-color: #dee4ff;
+  width: 84px;
+  height: 84px;
+  border-radius: 100%;
+}
+
+.ordersAndRevenue {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.ordersAndRevenue img {
+  width: 100%;
+}
+
+/* Order Summary Section */
+
+.ordersSummaryButtons {
+  background-color: #f4f5f9;
+  gap: 10px;
+  padding: 5px;
+  border-radius: 6px;
+}
+
+.ordersSummaryButtons button:not(.activeButton) {
+  border: none;
+  padding: 10px;
+  background-color: transparent;
+  border-radius: 6px;
+  color: #969ba0;
+  cursor: pointer;
+}
+
+.activeButton {
+  background-color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+}
+
+.greenCircle {
+  width: 11px;
+  height: 11px;
+  background-color: #2bc155;
+  border-radius: 50%;
+}
+
+.newOrdersInfo h4 {
+  background-color: #2bc155;
+  border-radius: 8px;
+  color: white;
+  width: 80px;
+  height: 40px;
+}
+
+
+
+.newOrders {
+  background-color: #e9ffef;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.newOrders a {
+  color: #2f4cdd;
+}
+
+.manageOrdersIcon span {
+  color: #2f4cdd;
+}
+
+.ordersSummaryTitle p {
+  color: #969ba0;
+}
+
+.ordersSummaryTitle h1 {
+  font-size: 1.5rem;
+}
+
+.ordersStatusContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+
+.orderStatus {
+  border: 1px solid #f2f2f2;
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.orderStatus h1 {
+  color: #3e4954;
+}
+
+.orderStatus h4 {
+  color: #969ba0;
+}
+
+
+.ordersSummary {
+  background-color: white;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+/* Customer Map Section */
+
+.customerMapAndDashboardLayout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+  gap: 10px;
+}
+
+.customerMap {
+  border-radius: 20px;
+}
+
+.customerMapAndDashboardLayout img {
+  width: 100%;
+  height: 300px;
+}
+
+.manageDashboardSection {
+  background-color: #3e4954;
+  border-radius: 20px;
+  padding: 10px;
+}
+
+.manageDashboardSection h1 {
+  width: 2rem;
+  font-size: 1.5rem;
+}
+
+.dashboardTextAndArrow span {
+  font-size: 2.5rem;
+}
+
+.dashboardTextAndArrow p {
+  width: 200px;
+  color: #ffffff87;
+}
+
+/* Revenue Section */
+
+.revenueSelectOption select {
+  background-color: #f4f5f9;
+  color: black;
+  border-radius: 6px;
+  width: 100px;
+  padding: 10px;
+}
+
+.revenueSection {
+  border-radius: 10px;
+}
+
+/* MEDIA SCREENS */
+
+@media (max-width: 1600px) {
+  .ordersSummaryButtons {
+    display: flex;
+  }
+  .customerMapText {
+    align-items: center;
+  }
+  .card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+
+@media (max-width: 1200px) {
+  .cardContainer {
+    grid-template-columns: 1fr 1fr;
+  }
+  .customerMapAndDashboardLayout {
+    grid-template-columns: 1fr;
+  }
+  .ordersAndRevenue {
+    grid-template-columns: 1fr;
+  }
+  .ordersSummaryButtons {
+    flex-direction: row;
+  }
+
+}
+
+@media (max-width: 880px) {
+  .ordersSummaryButtons {
+    display: flex;
+  }
+}
+
+@media (max-width: 768px) {
+  .cardContainer {
+    grid-template-columns: 1fr;
+  }
+ 
+}
+
+@media (max-width: 650px) {
+  .ordersSummaryTitleContainer {
+    flex-direction: column;
+    align-items: start;
+  }
+  .customerMapText {
+    flex-direction: column;
+    align-items: start;
+  }
+  .ordersSummaryButtons {
+    flex-direction: row;
+  }
+  .cardContainer {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .newOrders {
+    display: none;
+  }
+  .revenueTitleTextAndSelectOption {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 450px) {
+  .sectionTitle {
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+  }
+
+  .ordersStatusContainer {
+    display: flex;
+    flex-direction: column;
+  }
+  .orderStatus {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+}

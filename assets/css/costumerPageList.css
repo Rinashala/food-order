@@ -1,0 +1,312 @@
+body {
+    font-family: 'Poppins';
+    margin: 0px;
+    padding: 0px;
+    background-color: #F9F9F9;
+}
+
+.cursorPointer {
+    cursor: pointer;
+}
+
+.header-container {
+   display: flex;
+   justify-content: space-between;
+   padding: 20px;
+}
+
+
+.paragraph {
+    color: #969BA0;
+
+}
+
+.filter-button {
+    display: flex;
+    align-items: center;
+    background: #F4F5F9;
+    padding: 8px 12px;
+    border-radius: 12px;
+}
+
+.imgtwo {
+    margin-left: 40px;
+}
+
+
+.filter-button img {
+    width: 16px;
+    margin-right: 8px;
+}
+
+main {
+    padding: 20px;
+}
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    
+}
+
+thead th {
+text-align: left;
+    padding: 12px;
+    border-bottom: 2px solid #eee;
+}
+
+
+th,
+td {
+    padding: 10px;
+    text-align: left;
+
+}
+
+.title {
+    display: inline-flex;
+    gap: 10px;
+}
+
+tbody td {
+    padding: 15px;
+    margin: 20px;
+    color: #3E4954;
+
+}
+
+th img {
+    margin-left: 5px;
+    object-fit: contain;
+}
+
+tr a {
+    color: black;
+}
+
+
+.more-options {
+    position: relative;
+}
+.more-options img {
+    width: 16px;
+    text-align: center;
+    position: relative;
+}
+
+
+.lastOrder {
+    background-color: #3E49540F;
+    padding: 5px 10px;
+    border-radius: 10px;
+    width: 50px;
+    display: inline-block;
+    text-align: center;
+}
+
+.blueColone {
+    background-color: #F5F7FF;
+}
+
+
+.actions {
+    position: absolute;
+    top: 0;
+}
+
+.clickedCustomer {
+    background-color: #F5F7FF;
+}
+
+.closeBtn {
+    cursor: pointer;
+}
+
+
+
+.pop-up {
+    width: 100px;
+    position: absolute;
+    top: 60px;
+    right: 140px;
+    background: #FFFFFF;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 10px;
+    flex-direction: column;
+}
+
+.pop-up a {
+    text-decoration: none;
+}
+
+.viewDetail:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.viewDetail {
+    color: #2F4CDD;
+}
+
+.pagination {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    padding: 20px;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.pagesButtons {
+    display: flex;
+    align-items: center;
+    background-color: #E3E4EB;
+    border-radius: 6px;
+    padding: 3px;
+
+}
+
+
+.pagesButtons a:not(.activePage) {
+    text-decoration: none;
+    color: blue;
+    padding: 10px;
+    border-radius: 6px;
+    width: 20px;
+    text-align: center;
+}
+
+.activePage {
+    background-color: white;
+    color: black;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 6px;
+    width: 20px;
+    text-align: center;
+}
+
+.prevBtn {
+    background-color: #969BA0;
+    color: white;
+    width: 120px;
+    height: 53px;
+    border-radius: 6px;
+    padding-right: 10px;
+}
+
+.prevBtn a {
+    color: white;
+    text-decoration: none;
+}
+
+.nextBtn {
+    background-color: #2F4CDD;
+    width: 120px;
+    height: 53px;
+    border-radius: 6px;
+}
+
+.nextBtn a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+
+
+
+@media (max-width: 900px) {
+    body {
+        font-size: 14px;
+
+    }
+
+    table {
+        width: 100%;
+    }
+
+    thead {
+        display: none;
+
+    }
+
+    tbody {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    tr {
+        margin-bottom: 10px;
+        border: 1px solid #ddd;
+        padding: 10px;
+        background: #fff;
+    }
+
+    td {
+        display: flex;
+        padding: 8px;
+        border-bottom: 1px solid #ddd;
+    }
+
+}
+
+@media (max-width: 700px) {
+    .pagination {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pagination .buttons {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        justify-content: start;
+    }
+
+    .previousNext {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .pagesButtons {
+        align-self: start;
+    }
+
+    .threebuttons {
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+        margin-top: 10px;
+    }
+
+    .numbers,
+    .numberthree {
+        width: 100%;
+        padding: 10px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 470px){
+    .header-container{
+        flex-direction: column;
+    }
+
+    .filter-button {
+        display: flex;
+        align-items: center;
+        justify-self: start;
+    }
+   
+}

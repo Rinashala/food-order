@@ -1,0 +1,310 @@
+* {
+
+    padding: 0;
+    margin: 0;
+    font-family: 'poppins';
+}
+
+.dFlex {
+    display: flex;
+}
+
+.alignCenter {
+    align-items: center;
+}
+
+.justifyCenter {
+    justify-content: center;
+}
+
+.gap10px {
+    gap: 10px
+}
+
+.cursorPointer {
+    cursor: pointer;
+}
+
+.delivered {
+    color: #2BC155;
+    background-color: #2dc0560d;
+}
+
+.on-delivery {
+    color: #2F4CDD;
+    background-color: #2F4CDD0A;
+}
+
+.new-order {
+    color: #FF6D4D;
+    background-color: #FF6D4D1A;
+}
+
+.primaryColor {
+    color: #969BA0;
+}
+
+
+main {
+    background-color: #F9F9F9;
+    min-height: 120vh;
+}
+
+.mainContent {
+    padding: 20px;
+}
+
+.title {
+    display: flex;
+    justify-content: space-between;
+}
+
+.icons {
+    display: flex;
+    gap: 10px
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    
+}
+
+table td {
+    color: #3E4954;
+    
+
+}
+
+th,
+td {
+    padding: 10px;
+    text-align: left;
+
+}
+
+th {
+    border-bottom: 1px solid rgb(235, 234, 234);
+    color: #3E4954;
+
+}
+
+th p {
+    margin: 0px;
+}
+
+
+img {
+    object-fit: contain;
+}
+
+.statusIcon {
+    background-color: #F4F5F9;
+    align-items: center;
+    padding-left: 10px;
+    padding-right: 20px;
+    border-radius: 20px;
+}
+
+.calendar {
+    background-color: #F4F5F9;
+    align-items: center;
+    border-radius: 10px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.orderStatus {
+    width: 100px;
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+
+.status {
+    color: white;
+    background-color: #007bff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-align: center;
+    display: inline-block;
+}
+
+.clickedOrder {
+    background-color: #F5F7FF;
+}
+
+
+
+.orderContainer {
+    position: absolute;
+}
+
+
+.checkOrder {
+    position: absolute;
+    width: 150px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    box-shadow: 0px 0px 20px 10px #00000021;
+    border-radius: 10px;
+    top: 10px;
+    left: 0px;
+}
+
+.acceptText {
+    color: #2F4CDD;
+}
+
+.pagination {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.pagesButtons {
+    display: flex;
+    align-items: center;
+    background-color: #E3E4EB;
+    border-radius: 6px;
+    padding: 3px;
+
+}
+
+
+.pagesButtons a:not(.activePage) {
+    text-decoration: none;
+    color: blue;
+    padding: 10px;
+    border-radius: 6px;
+    width: 20px;
+    text-align: center;
+}
+
+.activePage {
+    background-color: white;
+    color: black;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 6px;
+    width: 20px;
+    text-align: center;
+}
+
+.prevBtn {
+    background-color: #969BA0;
+    color: white;
+    width: 120px;
+    height: 53px;
+    border-radius: 6px;
+    padding-right: 10px;
+}
+
+.prevBtn a {
+    color: white;
+    text-decoration: none;
+}
+
+.nextBtn {
+    background-color: #2F4CDD;
+    width: 120px;
+    height: 53px;
+    border-radius: 6px;
+}
+
+.nextBtn a {
+    color: white;
+    text-decoration: none;
+}
+
+
+
+
+@media (max-width: 850px) {
+
+    table,
+    thead,
+    tbody,
+    th,
+    td,
+    tr {
+        display: block;
+    }
+
+
+
+    tbody {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    tr {
+        background-color: white;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+        display: flex;
+        flex-direction: column;
+    }
+
+    td {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    td:last-child {
+        border-bottom: none;
+    }
+}
+
+@media (max-width: 670px) {
+    .pagination {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+}
+
+@media (max-width: 550px) {
+    .title {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 610px) {
+    .buttons {
+        flex-direction: column;
+        align-items: start;
+    }
+}
+
+@media (max-width: 460px){
+    .icons {
+        flex-direction: column;
+        align-items: start;
+    }
+}
+
+@media (max-width: 340px) {
+    .icons {
+        flex-direction: column;
+        align-items: start;
+    }
+}
