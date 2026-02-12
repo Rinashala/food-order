@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/review.css">
+
+
+</head>
+
+<body>
+
+    <!-- Aside bar  -->
+     
+    <aside>
+      <article class="asideTopIcons">
+        <article class="asideLogoAndName">
+          <figure class="asideTopLogo">
+            <img src="./assets/img/logo.png" alt="Logo" />
+          </figure>
+          <article class="asideTopName">
+            <h1>Davur</h1>
+          </article>
+        </article>
+
+        <article class="asideTopIcon">
+          <span class="material-symbols-outlined cursorPointer menuIcon">
+            menu
+          </span>
+          <article class="closeIcon">
+            <span class="material-symbols-outlined"> close </span>
+          </article>
+        </article>
+      </article>
+
+      <a href="index.html">
+        <article class="asideLinks dFlex flexDirectionColumn gap10px">
+          <article class="asideLink padding20px">
+            <img src="./assets/img/ic_dashboard.png" alt="Dashboard" />
+            <h1>Dashboard</h1>
+          </article>
+      </a>
+
+        <a href="orders.html">
+          <article class="asideLink padding20px asideLinkOrders">
+            <figure>
+             <img src="./assets/img/ic_order.png" alt="Order " />
+            </figure>
+            <h1 class="fweight500">
+             <p>Orders <span class="ordersNumber">25</span></p>
+            </h1>
+          </article>
+        </a>
+
+        
+
+       <a href="review-page.html">
+        <article
+        class="asideLink asideMenus padding20px dFlex justifyContentSpaceBetween"
+      >
+        <article class="asideMenusTextAndIcon">
+        
+          <img src="./assets/img/menus.png" alt="Menu" />
+      
+      
+          <h1 class="active">Reviews</h1>
+          <article class="activeLink"></article>
+     
+        </article>
+        <img src="assets/img/ic_right_arrow.png" alt="Right Arrow" />
+      </article>
+       </a>
+
+       <a href="costumerPageList.html">
+        <article class="asideLink dFlex flexDirectionColumn padding20px">
+          <article class="dFlex justifyContentSpaceBetween">
+            <article class="asideCustomersTextAndIcon">
+             <img src="./assets/img/ic_customer.png" alt="Customer" />
+             <h1 >Customers</h1>
+            </article>
+            <img src="./assets/img/ic_bottom_arrow.png" class="Bottom Arrow" />
+          </article>
+            <article class="asideCustomersMoreLinks dFlex flexDirectionColumn">
+            <a class="mainTextColor" href="#">Add New</a>
+            <a class="mainTextColor" href="#">Members</a>
+            <a class="mainTextColor" href="#">General Customers</a>
+          </article>
+        </article>
+       </a>
+
+        <a href="analytics.html">
+          <article class="asideLink padding20px dFlex justifyContentSpaceBetween">
+            <article class="asideAnalyticsTextAndIcon">
+             <img src="./assets/img/ic_analytics.png" class="Analytics Logo" />
+             <h1>Analytics</h1>
+            </article>
+            <img src="./assets/img/ic_right_arrow.png" class="Right Arrow Logo" />
+          </article>
+        </article>
+        </a>
+
+      <article class="asideMenu padding20px dFlex flexDirectionColumn gap20px">
+        <article class="asideAddMenusInfo">
+          <h4>Organize your menus through button below</h4>
+          <button class="cursorPointer">Add Menus</button>
+          <article class="asideAddMenusIcon">
+            <img src="./assets/img/addMenusIcon.png" class="Add Menu Icon" />
+          </article>
+        </article>
+        <article class="asideAllRights dFlex flexDirectionColumn gap10px">
+          <h4 class="primaryColor">Davur Restaurant Admin Dashboard</h4>
+          <h6 class="primaryColor">@ 2020 All Rights Reserved</h6>
+
+          <p class="primaryColor">Made with love by Peterdraw</p>
+        </article>
+      </article>
+    </aside>
+
+
+    
+    <div class="mainDiv">
+
+        <!-- Navbar -->
+         <nav class="navbar">
+            
+               <form>
+                <input type="text" placeholder="Search here" name="search">
+                <span class="material-symbols-outlined">
+                    search
+                </span>
+               </form>
+            
+
+            <article class="navLinks dFlex gap10px">
+                <a href="#">About</a>
+                <a class="activeNavLink" href="#">Tools</a>
+                <a href="#">Help</a>
+            </article>
+
+            <section class="dFlex alignItemsCenter gap30px ">
+                <article class="notificationIcon">
+                   <figure>
+                    <img src="./assets/img/ic_notification.png" alt="Notification" />
+                    <figcaption class="numberOfNotifications">
+                        <p>12</p>
+                    </figcaption>
+                   </figure>
+                </article>
+                <figure class="messageIcon">
+                    <img src="./assets/img/ic_chat.png" alt="Chat" />
+                    <figcaption class="numberOfMessages">
+                        <p>2</p>
+                    </figcaption>
+                </figure>
+                <figure class="giftIcon">
+                    <img src="./assets/img/ic_gift.png" alt="Gift" />
+                    <figcaption class="numberOfGiftIcon">
+                        <p>2</p>
+                    </figcaption>
+                </figure>
+                <figure class="settingsIcon">
+                    <img src="./assets/img/ic_setting.png" alt="Settings" />
+                    <figcaption class="statusOfSettings">
+                        <p>!</p>
+                    </figcaption>
+                </figure>
+                <article class="profileIcon">
+                    <p class="colorWhite">Hello, Samuel</p>
+                    <figure class="profileIconImage">
+                        <img src="./assets/img/profileImage.png" alt="Profile">
+                    </figure>
+                </article>
+                <figure class="profileIconOnly">
+                    <img src="./assets/img/profileImage.png" alt="Profile">
+                </figure>
+            </section>
+
+        </nav>
+        <!-- End of Navbar
+        
+        <-- Enter your page content here -->
+
+        <main class="reviewContent">
+           
+            <section
+              class="sectionTitle padding20px dFlex alignItemsCenter justifyContentSpaceBetween header-section"
+            >
+              <div class="sectionTitleText">
+                <h1 class="fweight500">Reviews</h1>
+                <p>
+                  <a href="index.html" class="activeSectionLink ">Dashboard </a>
+                  <span class="currentPageLink primaryColor">/ Customer Reviews</span>
+                </p>
+              </div>
+      
+              <div class="filter-box dFlex alignItemsCenter">
+                <img src="assets/img/calendar.png" alt="" />
+                <div class="filter-text dFlex">
+                  <span class="titleF">Filter Periode</span>
+                  <span class="dateF">4 June 2020 – 4 July 2020</span>
+                </div>
+                <img src="assets/img/reviews/arrow-down-gray.png" alt="" />
+              </div>
+            </section>
+            <!-- Slider reviews -->
+            <section class="slider-container positionRelative dFlex alignItemsCenter">
+              <button id="prevBtn" class="slider-btn positionAbsolute ">&gt;</button>
+              <div class="slider-wrapper">
+                <div class="slider dFlex" id="reviewSlider">
+
+                  <!-- We are rendering these with javascript -->
+
+                  <!--  -->
+                  <!-- <article class="card dFlex justifyContentSpaceBetween">
+                    <div class="card-head dFlex">
+                      <div class="card-head-left">
+                        <img src="./assets/img/reviews/placeholder.png" alt="Dish Image" />
+                      </div>
+                      <div class="card-head-right dFlex justifyContentSpaceBetween">
+                        <h3>Tuna soup spinach with himalaya salt</h3>
+                        <p class="category">MAIN COURSE</p>
+                      </div>
+                    </div>
+                    <p class="review-text">
+                      A very fine addition to the not over plentiful supply of good
+                      restaurants in this part of west London.
+                    </p>
+                    <div class="profile dFlex alignItemsCenter justifyContentSpaceBetween">
+                      <div class="profile-left dFlex">
+                        <img src="./assets/img/reviews/placeholder.png" alt="profile" class="profile-img" />
+                        <div class="name">
+                          <strong>Roberto Jr.</strong><br />
+                          <small>Head Marketing</small>
+                        </div>
+                      </div>
+                      <div class="rating dFlex alignItemsCenter">
+                        <span class="star">★</span>
+                        <span class="star-nr">4.5</span>
+                      </div>
+                    </div>
+                  </article>
+      
+                  <article class="card dFlex justifyContentSpaceBetween">
+                    <div class="card-head dFlex">
+                      <div class="card-head-left">
+                        <img src="./assets/img/reviews/placeholder.png" alt="Dish Image" />
+                      </div>
+                      <div class="card-head-right dFlex justifyContentSpaceBetween">
+                        <h3>Chicken curry special with cucumber</h3>
+                        <p class="category">MAIN COURSE</p>
+                      </div>
+                    </div>
+                    <p class="review-text">
+                      Fast, professional and friendly service, we ordered the six
+                      course tasting menu and every dish was spectacular
+                    </p>
+                    <div class="profile dFlex alignItemsCenter justifyContentSpaceBetween">
+                      <div class="profile-left dFlex">
+                        <img src="./assets/img/reviews/placeholder.png" alt="profile" class="profile-img" />
+                        <div class="name">
+                          <strong>Jubaedah</strong><br />
+                          <small>Food Vlogger</small>
+                        </div>
+                      </div>
+                      <div class="rating dFlex alignItemsCenter">
+                        <span class="star">★</span>
+                        <span class="star-nr">4.2</span>
+                      </div>
+                    </div>
+                  </article>
+      
+                  <article class="card dFlex justifyContentSpaceBetween">
+                    <div class="card-head dFlex">
+                      <div class="card-head-left">
+                        <img src="./assets/img/reviews/placeholder.png" alt="Dish Image" />
+                      </div>
+                      <div class="card-head-right dFlex justifyContentSpaceBetween">
+                        <h3>Watermelon juice with ice</h3>
+                        <p class="category">MAIN COURSE</p>
+                      </div>
+                    </div>
+                    <p class="review-text">
+                      This was not just great cooking but exceptional cooking using
+                      only the best ingredients.
+                    </p>
+                    <div class="profile dFlex alignItemsCenter justifyContentSpaceBetween">
+                      <div class="profile-left dFlex">
+                        <img src="./assets/img/reviews/placeholder.png" alt="profile" class="profile-img" />
+                        <div class="name">
+                          <strong>Steve Henry</strong><br />
+                          <small>Internship Students</small>
+                        </div>
+                      </div>
+                      <div class="rating dFlex alignItemsCenter">
+                        <span class="star">★</span>
+                        <span class="star-nr">4.0</span>
+                      </div>
+                    </div>
+                  </article>
+      
+                  <article class="card dFlex justifyContentSpaceBetween">
+                    <div class="card-head dFlex">
+                      <div class="card-head-left">
+                        <img src="./assets/img/reviews/placeholder.png" alt="Dish Image" />
+                      </div>
+                      <div class="card-head-right dFlex justifyContentSpaceBetween">
+                        <h3>Tuna soup spinach with himalaya salt</h3>
+                        <p class="category">MAIN COURSE</p>
+                      </div>
+                    </div>
+                    <p class="review-text">
+                      A very fine addition to the not over plentiful supply of good
+                      restaurants in this part of west London.
+                    </p>
+                    <div class="profile dFlex alignItemsCenter justifyContentSpaceBetween">
+                      <div class="profile-left dFlex">
+                        <img src="./assets/img/reviews/placeholder.png" alt="profile" class="profile-img" />
+                        <div class="name">
+                          <strong>Roberto Jr.</strong><br />
+                          <small>Head Marketing</small>
+                        </div>
+                      </div>
+                      <div class="rating dFlex alignItemsCenter">
+                        <span class="star">★</span>
+                        <span class="star-nr">4.5</span>
+                      </div>
+                    </div>
+                  </article> -->
+                  <!--  -->
+                </div>
+              </div>
+              <button id="nextBtn" class="slider-btn positionAbsolute">&lt;</button>
+            </section>
+      
+            <section>
+              <!-- others review -->
+              <article class="others-review-container dFlex justifyContentCenter">
+                <div class="other-review-head dFlex justifyContentSpaceBetween alignItemsCenter">
+                  <div class="other-review-title">
+                    <h2>Others review</h2>
+                    <p>Here is customer review about your restaurant</p>
+                  </div>
+                  <div class="filter-section dFlex">
+                    <select id="filter">
+                      <option value="latest">Latest</option>
+                      <option value="oldest">Oldest</option>
+                      <option value="highest">Highest Rating</option>
+                      <option value="lowest">Lowest Rating</option>
+                    </select>
+                  </div>
+                </div>
+                <div id="reviews-container">
+                  <!--  -->
+                  <div class="review dFlex justifyContentSpaceBetween">
+                    <div class="review-left dFlex">
+                      <img src="./assets/img/reviews/placeholder.png" alt="Reviewer Image" class="profile-img" />
+      
+                      <div class="review-header dFlex">
+                        <div class="review-card-head dFlex justifyContentSpaceBetween">
+                          <div class="title-date-header">
+                            <span class="review-title">James Kowalski</span>
+                            <div class="review-date">
+                              <small>Head Marketing &bull; 24 June 2020</small>
+                            </div>
+                          </div>
+                          <div class="tags dFlex">
+                            <span class="tag orange-tag"> Excelent </span>
+                          </div>
+                        </div>
+                        <p class="filter-review-text">
+                          We recently had dinner with friends at David CC and we all
+                          walked away with a great experience. Good food, pleasant
+                          environment, personal attention through all the evening.
+                          Thanks to the team and we will be back!
+                        </p>
+                      </div>
+                    </div>
+                    <div class="review-rating dFlex alignItemsCenter">
+                      <span>3.5 </span>
+                      <span class="review-star"
+                        >★★★★<span class="empty-star">★</span></span
+                      >
+                    </div>
+                  </div>
+      
+                  <div class="review dFlex justifyContentSpaceBetween">
+                    <div class="review-left dFlex">
+                      <img src="./assets/img/reviews/placeholder.png" alt="Reviewer Image" class="profile-img" />
+      
+                      <div class="review-header dFlex">
+                        <div class="review-card-head dFlex justifyContentSpaceBetween">
+                          <div class="title-date-header">
+                            <span class="review-title">Samuel Hawkins</span>
+                            <div class="review-date">
+                              <small>Head Marketing &bull; 24 June 2020</small>
+                            </div>
+                          </div>
+                          <div class="tags dFlex">
+                            <span class="tag orange-tag"> Recomended </span>
+                            <span class="tag orange-tag"> Great </span>
+                          </div>
+                        </div>
+                        <p class="filter-review-text">
+                          We recently had dinner with friends at David CC and we all
+                          walked away with a great experience. Good food, pleasant
+                          environment, personal attention through all the evening.
+                          Thanks to the team and we will be back!
+                        </p>
+                      </div>
+                    </div>
+                    <div class="review-rating dFlex alignItemsCenter">
+                      <span>4.8 </span>
+                      <span class="review-star"
+                        >★★★★★<span class="empty-star"></span
+                      ></span>
+                    </div>
+                  </div>
+      
+                  <div class="review dFlex justifyContentSpaceBetween">
+                    <div class="review-left dFlex">
+                      <img src="./assets/img/reviews/placeholder.png" alt="Reviewer Image" class="profile-img" />
+      
+                      <div class="review-header dFlex">
+                        <div class="review-card-head dFlex justifyContentSpaceBetween">
+                          <div class="title-date-header">
+                            <span class="review-title">Dicky Sitompul</span>
+                            <div class="review-date">
+                              <small>Head Marketing &bull; 24 June 2020</small>
+                            </div>
+                          </div>
+                          <div class="tags dFlex">
+                            <span class="tag orange-tag"> Good Services </span>
+                            <span class="tag orange-tag"> Great </span>
+                          </div>
+                        </div>
+                        <p class="filter-review-text">
+                          We recently had dinner with friends at David CC and we all
+                          walked away with a great experience. Good food, pleasant
+                          environment, personal attention through all the evening.
+                          Thanks to the team and we will be back!
+                        </p>
+                      </div>
+                    </div>
+                    <div class="review-rating dFlex alignItemsCenter">
+                      <span>4.5 </span>
+                      <span class="review-star"
+                        >★★★★<span class="empty-star">★</span></span
+                      >
+                    </div>
+                  </div>
+      
+                  <div class="review dFlex justifyContentSpaceBetween">
+                    <div class="review-left dFlex">
+                      <img src="./assets/img/reviews/placeholder.png" alt="Reviewer Image" class="profile-img" />
+      
+                      <div class="review-header dFlex">
+                        <span class="review-title">Dracule Mihawk</span>
+                        <div class="review-date">
+                          <small>Head Marketing &bull; 24 June 2020</small>
+                        </div>
+                        <p class="filter-review-text">
+                          We recently had dinner with friends at David CC and we all
+                          walked away with a great experience. Good food, pleasant
+                          environment, personal attention through all the evening.
+                          Thanks to the team and we will be back!
+                        </p>
+                      </div>
+                    </div>
+                    <div class="review-rating dFlex alignItemsCenter">
+                      <span>2.7 </span>
+                      <span class="review-star"
+                        >★★★<span class="empty-star">★★</span></span
+                      >
+                    </div>
+                  </div>
+      
+                  <div class="review dFlex justifyContentSpaceBetween">
+                    <div class="review-left dFlex">
+                      <img src="./assets/img/reviews/placeholder.png" alt="Reviewer Image" class="profile-img" />
+      
+                      <div class="review-header dFlex">
+                        <div class="review-card-head dFlex justifyContentSpaceBetween">
+                          <div class="title-date-header">
+                            <span class="review-title">Alecia Kree</span>
+                            <div class="review-date">
+                              <small>Head Marketing &bull; 24 June 2020</small>
+                            </div>
+                          </div>
+                          <div class="tags dFlex">
+                            <span class="tag orange-tag"> Delcious </span>
+                            <span class="tag orange-tag"> Excelent </span>
+                            <span class="tag orange-tag"> Good Services </span>
+                          </div>
+                        </div>
+                        <p class="filter-review-text">
+                          We recently had dinner with friends at David CC and we all
+                          walked away with a great experience. Good food, pleasant
+                          environment, personal attention through all the evening.
+                          Thanks to the team and we will be back!
+                        </p>
+                      </div>
+                    </div>
+                    <div class="review-rating dFlex alignItemsCenter">
+                      <span>5.0 </span>
+                      <span class="review-star"
+                        >★★★★★<span class="empty-star"></span
+                      ></span>
+                    </div>
+                  </div>
+      
+                  <div class="review dFlex justifyContentSpaceBetween">
+                    <div class="review-left dFlex">
+                      <img src="./assets/img/reviews/placeholder.png" alt="Reviewer Image" class="profile-img" />
+      
+                      <div class="review-header dFlex">
+                        <div class="review-card-head dFlex justifyContentSpaceBetween">
+                          <div class="title-date-header">
+                            <span class="review-title">Sanji Lee</span>
+                            <div class="review-date">
+                              <small>Head Marketing &bull; 24 June 2020</small>
+                            </div>
+                          </div>
+                          <div class="tags dFlex">
+                            <span class="tag orange-tag"> Excelent </span>
+                          </div>
+                        </div>
+                        <p class="filter-review-text">
+                          We recently had dinner with friends at David CC and we all
+                          walked away with a great experience. Good food, pleasant
+                          environment, personal attention through all the evening.
+                          Thanks to the team and we will be back!
+                        </p>
+                      </div>
+                    </div>
+                    <div class="review-rating dFlex alignItemsCenter">
+                      <span>4.5 </span>
+                      <span class="review-star"
+                        >★★★★<span class="empty-star">★</span></span
+                      >
+                    </div>
+                  </div>
+                  <!--  -->
+                </div>
+      
+                <button class="load-more dFlex alignItemsCenter" id="loadMoreBtn">
+                  Load More <img src="assets/img/reviews/arrow-down.png" alt="arrow" />
+                </button>
+              </article>
+      
+              <!-- Newest -->
+              <article class="newest-review-container positionRelative">
+                <div class="newest-review-header dFlex alignItemsCenter justifyContentSpaceBetween">
+                  <span>🔥 Newest</span>
+                  <div class="newestBtns dFlex">
+                    <button id="prevNewReview">&lt;</button>
+                    <button id="nextNewReview">&gt;</button>
+                  </div>
+                </div>
+                <div class="review-content dFlex" id="reviewContent">
+                  <!--  -->
+      
+                  <div class="review-left dFlex">
+                    <img src="./assets/img/reviews/placeholder.png" alt="profile" class="profile-img" />
+                    <div>
+                      <h3>James Kowalski</h3>
+                      <p>Head Marketing</p>
+                    </div>
+                  </div>
+                  <p>
+                    This was not just great cooking but exceptional cooking using only
+                    the best ingredients.
+                  </p>
+      
+                  <p>
+                    Fast, professional and friendly service, we ordered the six course
+                    tasting menu and every dish was spectacular
+                  </p>
+                  <div class="tags dFlex">
+                    <span class="tag">Excelent</span>
+                    <span class="tag">Good Services</span>
+                    <span class="tag">Recomended</span>
+                    <span class="tag">Satisfying</span>
+                  </div>
+      
+                  <!--  -->
+                </div>
+                <div class="rating-box dFlex alignItemsCenter">
+                  <span id="ratingValue">3.5</span>
+                  <span class="stars" id="starsDisplay"
+                    >★★★★<span class="star-opacity">★</span></span
+                  >
+                </div>
+              </article>
+          
+            </section>
+ 
+    </main>
+
+        <!-- End of page content -->
+
+
+    </div>
+
+
+
+    
+    <script type="module"  src="./assets/js/reviews/newestReview.js"></script>
+    <script type="module"   src="./assets/js/reviews/sliderReview.js"></script>
+</body>
+
+</html>

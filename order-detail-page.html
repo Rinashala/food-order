@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Details</title>
+    <link rel="stylesheet" href="./assets/css/OrderDetailPage.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+        <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      />
+
+</head>
+
+<body>
+    <!-- Aside bar  -->
+
+    <aside>
+        <article class="asideTopIcons">
+            <article class="asideLogoAndName">
+                <figure class="asideTopLogo">
+                    <img src="./assets/img/logo.png" alt="Logo">
+                </figure>
+                <article class="asideTopName">
+                    <h1>Davur</h1>
+                </article>
+            </article>
+
+            <article class="asideTopIcon">
+                <span class="material-symbols-outlined cursorPointer menuIcon">
+                    menu
+                </span>
+                <article class="closeIcon">
+                    <span class="material-symbols-outlined">
+                        close
+                    </span>
+                </article>
+            </article>
+        </article>
+
+        <article class="asideLinks dFlex flexDirectionColumn gap10px">
+            <article class="asideLink padding20px ">
+               <a href="index.html"> <img src="./assets/img/ic_dashboard.png" alt="Dashboard" /></a>
+                <a href="index.html"><h1>Dashboard</h1></a>
+                <article class=""></article>
+            </article>
+
+            <article class="asideLink padding20px asideLinkOrders">
+                <figure>
+                   <a href="orders.html"> <img src="./assets/img/ic_order.png" alt="Order" /></a>
+                </figure>
+                <a href="orders.html"><h1 class="fweight500">Orders <span class="ordersNumber">25</span></h1></a>
+            </article>
+
+            <article class="asideLink asideMenus padding20px dFlex justifyContentSpaceBetween">
+                <article class="asideMenusTextAndIcon">
+                    <a href="review-page.html"><img src="./assets/img/menus.png" alt="Menu" /></a>
+                    <a href="review-page.html"><h1>Reviews</h1></a>
+                </article>
+                <img src="assets/img/ic_right_arrow.png" alt="Right Arrow" />
+
+
+            </article>
+
+            <article class="asideLink  dFlex flexDirectionColumn padding20px">
+                <article class="dFlex justifyContentSpaceBetween">
+                    <article class="asideCustomersTextAndIcon">
+                        <a href="costumerPageList.html"><img src="./assets/img/ic_customer.png" alt="Customer" /></a>
+                        <a href="costumerPageList.html"><h1>Customers</h1></a>
+                    </article>
+                    <img src="./assets/img/ic_bottom_arrow.png" class="Bottom Arrow" />
+                </article>
+                <article class="asideCustomersMoreLinks dFlex flexDirectionColumn">
+                    <a class='mainTextColor' href="#">Add New</a>
+                    <a class="mainTextColor" href="#">Members</a>
+                    <a class="mainTextColor" href="#">General Customers</a>
+                </article>
+            </article>
+
+
+
+
+            <article class="asideLink  padding20px dFlex justifyContentSpaceBetween">
+                <article class="asideAnalyticsTextAndIcon">
+                   <a href="analytics.html"> <img src="./assets/img/ic_analytics.png" class="Analytics Logo" /></a>
+                   <a href="analytics.html"> <h1>Analytics</h1></a>
+                </article>
+                <img src="./assets/img/ic_right_arrow.png" class="Right Arrow Logo" />
+            </article>
+        </article>
+
+        <article class="asideMenu padding20px dFlex flexDirectionColumn gap20px">
+            <article class="asideAddMenusInfo ">
+                <h4>Organize your menus through button below</h4>
+                <button class="cursorPointer">Add Menus</button>
+                <article class="asideAddMenusIcon">
+                    <img src="./assets/img/addMenusIcon.png" class="Add Menu Icon" />
+                </article>
+            </article>
+            <article class="asideAllRights dFlex flexDirectionColumn gap10px">
+                <h4 class="primaryColor">Davur Restaurant Admin Dashboard</h4>
+                <h6 class="primaryColor">@ 2020 All Rights Reserved</h6>
+
+                <p class="primaryColor">Made with love by peterdraw</p>
+            </article>
+        </article>
+
+
+    </aside>
+
+
+    <div class="OrderDetailsPage">
+        <!-- Navbar -->
+        <nav class="navbar">
+
+            <form>
+                <input type="text" placeholder="Search here" name="search">
+                <span class="material-symbols-outlined">
+                    search
+                </span>
+            </form>
+
+
+            <article class="navLinks dFlex gap10px">
+                <a href="#">About</a>
+                <a class="activeNavLink" href="#">Tools</a>
+                <a href="#">Help</a>
+            </article>
+
+            <section class="dFlex alignItemsCenter gap30px">
+                <article class="notificationIcon">
+                    <figure>
+                        <img src="./assets/img/ic_notification.png" alt="Notification" />
+                        <figcaption class="numberOfNotifications">
+                            <p>12</p>
+                        </figcaption>
+                    </figure>
+                </article>
+                <figure class="messageIcon">
+                    <img src="./assets/img/ic_chat.png" alt="Chat" />
+                    <figcaption class="numberOfMessages">
+                        <p>2</p>
+                    </figcaption>
+                </figure>
+                <figure class="giftIcon">
+                    <img src="./assets/img/ic_gift.png" alt="Gift" />
+                    <figcaption class="numberOfGiftIcon">
+                        <p>2</p>
+                    </figcaption>
+                </figure>
+                <figure class="settingsIcon">
+                    <img src="./assets/img/ic_setting.png" alt="Settings" />
+                    <figcaption class="statusOfSettings">
+                        <p>!</p>
+                    </figcaption>
+                </figure>
+                <article class="profileIcon">
+                    <p class="colorWhite">Hello, Samuel</p>
+                    <figure class="profileIconImage">
+                        <img src="./assets/img/profileImage.png" alt="Profile">
+                    </figure>
+                </article>
+                <figure class="profileIconOnly">
+                    <img src="./assets/img/profileImage.png" alt="Profile">
+                </figure>
+            </section>
+
+        </nav>
+        <!-- End of Navbar -->
+        <section class="orderDetailPageTitle dFlex justifyContentSpaceBetween padding20px">
+
+            <article>
+                <h1 class="pageTitle">Order ID #5552351</h1>
+                <div class="dFlex gap10px">
+                    <a href="#">Orders /</a>
+                    <p>Order Detaills</p>
+                </div>
+            </article>
+            <article class="dFlex OnDelivery padding10px justifyContentSpaceBetween alignItemsCenter">
+                <figure>
+                    <img src="./assets/img/thunder.png" alt="Thunder" class="thunderIcon">
+                </figure>
+                <p>ON DELIVERY</p>
+                <figure>
+                    <img src="./assets/img/downarrow.png" alt="arrow" class="arrowIcon">
+                </figure>
+
+            </article>
+
+
+        </section>
+
+        <main class="mainDiv">
+            <section class="customerAndTimelineSection dFlex flexDirectionColumn gap30px">
+                <div class="costumerSection">
+                    <div
+                        class="dFlex flexDirectionColumn justifyContentCenter alignItemsCenter textAlignCenter padding10px">
+                        <img src="./assets/img/profileimg.png" alt="Profile" class="profileimg padding20px">
+                        <p class="padding10px">James Witwicky</p>
+                        <p class="padding10px costumer">Costumer</p>
+                    </div>
+                    <div class="NoteOrderContainer">
+                        <div class="noteOrder padding20px">
+                            <p class="NoteOrderContainerTitle">Note Order</p>
+                            <p class="NoteOrderContainerDscp fWeight400">Lorem ipsum dolor, sit amet consectetur
+                                adipisicing elit.
+                                Voluptates doloremque harum commodi
+                                possimus ducimus ut atque cumque perspiciatis eius obcaecati, excepturi quisquam
+                                libero
+                                mollitia officiis id minima dolores maiores dolorum!</p>
+                        </div>
+                        <div class="DeliverSection dFlex gap10px padding20px"><img src="./assets/img/iconDelivery.png"
+                                alt="iconDelivery" class="iconDelivery">
+                            <p>6 The Avenue, London<br>
+                                EC50 4GN</p>
+                        </div>
+                    </div>
+
+
+                </div>
+                <div class="TimelineSection padding20px">
+                    <p class="TimelineSectionTitle">History</p>
+                    <div class="historyStats">
+                        <div class="dFlex padding10px alignItemsCenter gap10px">
+                            <div class="progressStatus bgGrayStatus">
+                                <div class="progressDot">
+                                    <img src="./assets/img/dot_1.png" alt="" width="22px" height="22px">
+                                </div>
+                            </div>
+                            <div class="">
+                                <p>Order Delivered </p>
+                                <p class="grey"> -</p>
+                            </div>
+                        </div>
+                        <div class="dFlex padding10px alignItemsCenter gap10px">
+                            <div class="progressStatus bgBlueStatus">
+                                <div class="progressDot">
+                                    <img src="./assets/img/dot.png" alt="" width="22px" height="22px">
+                                </div>
+                            </div>
+                            <div class="">
+                                <p>On Delivery </p>
+                                <p class="grey">Sat,13 July 2020, 12:22 PM</p>
+                            </div>
+                        </div>
+                        <div class="dFlex padding10px alignItemsCenter gap10px">
+                            <div class="progressStatus bgBlueStatus">
+                                <div class="progressDot">
+                                    <img src="./assets/img/dot.png" alt="" width="22px" height="22px">
+                                </div>
+                            </div>
+                            <div class="">
+                                <p>Payment Success</p>
+                                <p class="grey">Fri,12 July 2020, 3:36 AM</p>
+                            </div>
+                        </div>
+
+                        <div class="dFlex padding10px alignItemsCenter gap10px">
+                            <div class="progressStatus bgBlueStatus">
+                                <div class="progressDot ">
+                                    <img src="./assets/img/dot.png" alt="" width="22px" height="22px">
+                                </div>
+                            </div>
+                            <div class="">
+                                <p>Order Created</p>
+                                <p class="grey"> Thu,11 July 2020, 14:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+            <section class="itemsAndTrackOrder dFlex flexDirectionColumn gap50px">
+                <section class="ItemsSection">
+                    <article class="dGrid ItemsOrderTitles padding20px">
+                        <p class="itemsText">Items</p>
+                        <div class="dFlex justifyContentSpaceBetween  gap50px">
+                            <p>Qty</p>
+                            <p>Price</p>
+                            <p>Total Price</p>
+                        </div>
+                    </article>
+                    <hr>
+                    <section class="orders padding20px">
+                        <section class="dGrid ItemsOrderTitles padding20px order">
+                            <div class="dFlex gap10px orderImage">
+                                <figure>
+                                    <img src="./assets/img/imageProduct.png" alt="imageProduct" class="imageProduct">
+                                </figure>
+                                <div>
+                                    <p class="MCtext">MAIN COURSE</p>
+                                    <p class="ItemName">Chicken curry special with cucumber</p>
+                                    <figure>
+                                        <img src="./assets/img/ratingreviews.png" width="" alt="ratingreviews"
+                                            class="ratingreviews">
+                                    </figure>
+                                </div>
+                            </div>
+                            <div class="dGrid justifyContentSpaceBetween  priceSection ">
+                                <div class="dFlex justifyContentSpaceBetween alignItemsCenter">
+                                    <p>3x</p>
+                                    <p>$14.99</p>
+                                    <p>$44.97</p>
+                                </div>
+                                <figure>
+                                    <img src="./assets/img/x-circle 1.png" alt="x-circle" class="x-circle">
+                                </figure>
+                            </div>
+
+                        </section>
+                        <section class="dGrid ItemsOrderTitles padding20px order">
+                            <article class="dFlex gap10px orderImage">
+                                <figure> <img src="./assets/img/imageProduct.png" alt="imageProduct"
+                                        class="imageProduct"></figure>
+                                <div>
+                                    <p class="MCtext">MAIN COURSE</p>
+                                    <p class="ItemName">Chicken curry special with cucumber</p>
+                                    <figure>
+                                        <img src="./assets/img/ratingreviews.png" alt="ratingreviews"
+                                            class="ratingreviews">
+                                    </figure>
+                                </div>
+                            </article>
+                            <article class="dGrid justifyContentSpaceBetween  priceSection ">
+                                <article class="dFlex justifyContentSpaceBetween alignItemsCenter">
+                                    <p>3x</p>
+                                    <p>$14.99</p>
+                                    <p>$44.97</p>
+                                </article>
+                                <figure>
+                                    <img src="./assets/img/x-circle 1.png" alt="x-circle" class="x-circle">
+                                </figure>
+                            </article>
+
+                        </section>
+                        <section class="dGrid ItemsOrderTitles padding20px order">
+                            <article class="dFlex gap10px orderImage">
+                                <figure>
+                                    <img src="./assets/img/imageProduct.png" alt="imageProduct" class="imageProduct">
+                                </figure>
+                                <article>
+                                    <p class="MCtext">MAIN COURSE</p>
+                                    <p class="ItemName">Chicken curry special with cucumber</p>
+                                    <figure>
+                                        <img src="./assets/img/ratingreviews.png" alt="ratingreviews"
+                                            class="ratingreviews">
+                                    </figure>
+                                </article>
+                            </article>
+                            <article class="dGrid justifyContentSpaceBetween  priceSection ">
+                                <article class="dFlex justifyContentSpaceBetween alignItemsCenter">
+                                    <p>3x</p>
+                                    <p>$14.99</p>
+                                    <p>$44.97</p>
+                                </article>
+                                <figure>
+                                    <img src="./assets/img/x-circle 1.png" alt="x-circle" class="x-circle">
+                                </figure>
+                            </article>
+                        </section>
+                    </section>
+                </section>
+                <section class="TrackOrderSection">
+                    <figure>
+                        <img src="./assets/img/map.png" alt="map" width="100%">
+                    </figure>
+                    <p class="padding10px">Delivery by</p>
+                    <article class="padding20px dGrid deliverBySection">
+                        <article class="dFlex deliveryProfileSection alignItemsCenter gap20px">
+                            <figure>
+                                <img src="./assets/img/profilePicture.png" alt="profile" width="68px">
+                            </figure>
+                            <article class="textAlignCenter">
+                                <p>Kevin Hobs Jr.</p>
+                                <p class="grey">ID 412455</p>
+                            </article>
+                        </article>
+                        <article class="dFlex gap10px  telephoneAndTime">
+                            <div class="dFlex padding20px  justifyContentCenter alignItemsCenter gap20px">
+                                <figure class="trackOrderIcon">
+                                    <img src="./assets/img/ic_telephone.png" alt="phone" class="telephoneIcon">
+                                </figure>
+                                <div class="textAlignCenter">
+                                    <p class="grey">telephone</p>
+                                    <p class="f10px">+12 345 5662 66</p>
+                                </div>
+                            </div>
+                            <div class="dFlex padding20px justifyContentCenter alignItemsCenter gap20px">
+                                <figure class="trackOrderIcon">
+                                    <img src="./assets/img/shipping.png" width="30px" height="30px">
+                                </figure>
+                                <div class="textAlignCenter ">
+                                    <p class="grey">Delivery Time</p>
+                                    <p>12:25AM</p>
+                                </div>
+                            </div>
+                        </article>
+                    </article>
+                </section>
+
+            </section>
+        </main>
+
+    </div>
+</body>
+
+</html>
